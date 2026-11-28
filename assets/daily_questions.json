@@ -1,105 +1,105 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "questions": [
     {
-      "category": "sql",
-      "question": "What is ROW_NUMBER()?",
-      "answer": "ROW_NUMBER() assigns a unique sequential number to each row within a result set."
-    },
-    {
-      "category": "os",
-      "question": "What is deadlock avoidance?",
-      "answer": "Deadlock avoidance dynamically allocates resources in a way that prevents the system from entering an unsafe state."
-    },
-    {
-      "category": "system_design",
-      "question": "Why is idempotency important in distributed systems?",
-      "answer": "It prevents duplicate processing caused by retries, failures, or network issues."
-    },
-    {
       "category": "hr",
-      "question": "HR Interview Question 84",
+      "question": "HR Interview Question 62",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "python",
-      "question": "What is PEP 8?",
-      "answer": "PEP 8 is the official Python style guide that defines coding conventions for readability and consistency."
+      "category": "sql",
+      "question": "What does COUNT() do?",
+      "answer": "COUNT() returns the number of rows matching a specified condition."
     },
     {
-      "category": "system_design",
-      "question": "What is scalability?",
-      "answer": "Scalability is the ability of a system to handle increasing workloads by adding resources."
+      "category": "python",
+      "question": "What is the difference between parameters and arguments?",
+      "answer": "Parameters are variables defined in a function declaration, whereas arguments are the actual values passed during a function call."
     },
     {
       "category": "os",
-      "question": "What is a soft real-time system?",
-      "answer": "A soft real-time system aims to meet deadlines, but occasional misses are tolerable."
+      "question": "What is RAID?",
+      "answer": "RAID (Redundant Array of Independent Disks) combines multiple disks to improve performance, reliability, or both."
+    },
+    {
+      "category": "dsa",
+      "question": "What is cycle detection in a graph?",
+      "answer": "Cycle detection is the process of determining whether a graph contains a path that starts and ends at the same vertex."
     },
     {
       "category": "sql",
-      "question": "What is a RIGHT JOIN?",
-      "answer": "RIGHT JOIN returns all rows from the right table and matching rows from the left table."
+      "question": "What is EXCEPT (or MINUS)?",
+      "answer": "EXCEPT returns rows present in the first query but not in the second query."
     },
     {
-      "category": "networking",
-      "question": "What is the difference between an IP address and a MAC address?",
-      "answer": "An IP address identifies a device logically on a network, while a MAC address identifies network hardware physically."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 46",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+      "category": "dsa",
+      "question": "What is a complete binary tree?",
+      "answer": "A complete binary tree is a binary tree where all levels are completely filled except possibly the last level, which is filled from left to right."
     },
     {
       "category": "python",
-      "question": "What is the purpose of the except block?",
-      "answer": "The except block handles exceptions raised in the corresponding try block."
-    },
-    {
-      "category": "oop",
-      "question": "What is a UML Sequence Diagram?",
-      "answer": "A UML Sequence Diagram illustrates interactions between objects over time."
+      "question": "What is the yield keyword?",
+      "answer": "yield returns a value from a generator and preserves the function's state for future execution."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 76",
+      "question": "Java Interview Question 73",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
-      "category": "dbms",
-      "question": "What is Consistency in ACID?",
-      "answer": "Consistency ensures that a transaction brings the database from one valid state to another valid state."
-    },
-    {
-      "category": "oop",
-      "question": "What is delegation in OOP?",
-      "answer": "Delegation is a design technique where an object forwards a task to another helper object."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 77",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a binary tree?",
-      "answer": "A binary tree is a tree data structure in which each node has at most two children."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a clustered index?",
-      "answer": "A clustered index determines the physical order of data rows in a table."
+      "category": "hr",
+      "question": "HR Interview Question 87",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "networking",
-      "question": "What is CIDR?",
-      "answer": "Classless Inter-Domain Routing (CIDR) is a method of allocating IP addresses and routing using variable-length subnet masks."
+      "question": "What is UDP?",
+      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
     },
     {
-      "category": "dsa",
-      "question": "What is Breadth-First Search (BFS)?",
-      "answer": "BFS is a graph traversal algorithm that explores vertices level by level using a queue."
+      "category": "system_design",
+      "question": "What are examples of message queue systems?",
+      "answer": "Apache Kafka, RabbitMQ, Amazon SQS, ActiveMQ, and Google Pub/Sub."
+    },
+    {
+      "category": "dbms",
+      "question": "What is total participation?",
+      "answer": "Total participation means every entity must participate in at least one relationship instance."
+    },
+    {
+      "category": "networking",
+      "question": "What are the key factors in diagnosing network issues?",
+      "answer": "Checking connectivity, DNS resolution, routing, latency, packet loss, bandwidth utilization, and firewall configurations."
+    },
+    {
+      "category": "oop",
+      "question": "Can a class inherit from multiple classes?",
+      "answer": "Most OOP languages such as Java do not support multiple class inheritance directly to avoid ambiguity."
+    },
+    {
+      "category": "dbms",
+      "question": "What is serializability?",
+      "answer": "Serializability ensures concurrent execution produces the same result as some serial execution."
+    },
+    {
+      "category": "system_design",
+      "question": "Why are CDNs used?",
+      "answer": "CDNs reduce latency, improve content delivery speed, and decrease load on origin servers."
+    },
+    {
+      "category": "oop",
+      "question": "What are the benefits of dependency injection?",
+      "answer": "Dependency injection improves testability, flexibility, maintainability, and adherence to the Dependency Inversion Principle."
+    },
+    {
+      "category": "java",
+      "question": "What is an object in Java?",
+      "answer": "An object is an instance of a class containing state and behavior."
+    },
+    {
+      "category": "os",
+      "question": "What is response time?",
+      "answer": "Response time is the time between submitting a request and receiving the first response."
     }
   ]
 }
