@@ -1,105 +1,105 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "questions": [
     {
+      "category": "os",
+      "question": "What is aging in operating systems?",
+      "answer": "Aging gradually increases the priority of waiting processes to prevent starvation."
+    },
+    {
+      "category": "dbms",
+      "question": "What is the Second Normal Form (2NF)?",
+      "answer": "A relation is in 2NF if it is in 1NF and all non-key attributes are fully functionally dependent on the primary key."
+    },
+    {
+      "category": "dsa",
+      "question": "What is the Find operation in DSU?",
+      "answer": "The Find operation returns the representative element of the set containing a given element."
+    },
+    {
+      "category": "networking",
+      "question": "What is Congestion Avoidance?",
+      "answer": "Congestion Avoidance is a TCP phase where the congestion window grows linearly to prevent network overload."
+    },
+    {
+      "category": "python",
+      "question": "What is an exception in Python?",
+      "answer": "An exception is an event that occurs during program execution and disrupts the normal flow of instructions."
+    },
+    {
+      "category": "sql",
+      "question": "What is a transaction in SQL?",
+      "answer": "A transaction is a sequence of operations executed as a single logical unit of work."
+    },
+    {
+      "category": "oop",
+      "question": "What is polymorphism?",
+      "answer": "Polymorphism allows objects of different classes to be treated through a common interface while exhibiting different behaviors."
+    },
+    {
+      "category": "oop",
+      "question": "What is a destructor?",
+      "answer": "A destructor is a special method used to release resources when an object is destroyed."
+    },
+    {
+      "category": "networking",
+      "question": "What is flow control in TCP?",
+      "answer": "Flow control prevents a sender from overwhelming a receiver by regulating data transmission rates."
+    },
+    {
+      "category": "system_design",
+      "question": "What is strong consistency?",
+      "answer": "Strong consistency ensures every read returns the most recent write."
+    },
+    {
       "category": "hr",
-      "question": "HR Interview Question 62",
+      "question": "HR Interview Question 26",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "sql",
-      "question": "What does COUNT() do?",
-      "answer": "COUNT() returns the number of rows matching a specified condition."
-    },
-    {
-      "category": "python",
-      "question": "What is the difference between parameters and arguments?",
-      "answer": "Parameters are variables defined in a function declaration, whereas arguments are the actual values passed during a function call."
-    },
-    {
-      "category": "os",
-      "question": "What is RAID?",
-      "answer": "RAID (Redundant Array of Independent Disks) combines multiple disks to improve performance, reliability, or both."
-    },
-    {
-      "category": "dsa",
-      "question": "What is cycle detection in a graph?",
-      "answer": "Cycle detection is the process of determining whether a graph contains a path that starts and ends at the same vertex."
-    },
-    {
-      "category": "sql",
-      "question": "What is EXCEPT (or MINUS)?",
-      "answer": "EXCEPT returns rows present in the first query but not in the second query."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a complete binary tree?",
-      "answer": "A complete binary tree is a binary tree where all levels are completely filled except possibly the last level, which is filled from left to right."
-    },
-    {
-      "category": "python",
-      "question": "What is the yield keyword?",
-      "answer": "yield returns a value from a generator and preserves the function's state for future execution."
+      "category": "hr",
+      "question": "HR Interview Question 51",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 73",
+      "question": "Java Interview Question 90",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
-      "category": "hr",
-      "question": "HR Interview Question 87",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "networking",
-      "question": "What is UDP?",
-      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
-    },
-    {
-      "category": "system_design",
-      "question": "What are examples of message queue systems?",
-      "answer": "Apache Kafka, RabbitMQ, Amazon SQS, ActiveMQ, and Google Pub/Sub."
-    },
-    {
-      "category": "dbms",
-      "question": "What is total participation?",
-      "answer": "Total participation means every entity must participate in at least one relationship instance."
-    },
-    {
-      "category": "networking",
-      "question": "What are the key factors in diagnosing network issues?",
-      "answer": "Checking connectivity, DNS resolution, routing, latency, packet loss, bandwidth utilization, and firewall configurations."
-    },
-    {
-      "category": "oop",
-      "question": "Can a class inherit from multiple classes?",
-      "answer": "Most OOP languages such as Java do not support multiple class inheritance directly to avoid ambiguity."
-    },
-    {
-      "category": "dbms",
-      "question": "What is serializability?",
-      "answer": "Serializability ensures concurrent execution produces the same result as some serial execution."
-    },
-    {
-      "category": "system_design",
-      "question": "Why are CDNs used?",
-      "answer": "CDNs reduce latency, improve content delivery speed, and decrease load on origin servers."
-    },
-    {
-      "category": "oop",
-      "question": "What are the benefits of dependency injection?",
-      "answer": "Dependency injection improves testability, flexibility, maintainability, and adherence to the Dependency Inversion Principle."
-    },
-    {
       "category": "java",
-      "question": "What is an object in Java?",
-      "answer": "An object is an instance of a class containing state and behavior."
+      "question": "What is a class in Java?",
+      "answer": "A class is a blueprint for creating objects that defines attributes and methods."
+    },
+    {
+      "category": "dbms",
+      "question": "What is view serializability?",
+      "answer": "View serializability ensures that transactions produce the same final database state and read values as a serial schedule."
+    },
+    {
+      "category": "system_design",
+      "question": "What is write-through caching?",
+      "answer": "Write-through caching updates the cache and database simultaneously whenever data is written."
     },
     {
       "category": "os",
-      "question": "What is response time?",
-      "answer": "Response time is the time between submitting a request and receiving the first response."
+      "question": "What is segmentation?",
+      "answer": "Segmentation is a memory management technique that divides memory into variable-sized logical segments."
+    },
+    {
+      "category": "sql",
+      "question": "What is DCL in SQL?",
+      "answer": "Data Control Language (DCL) consists of commands used to control database permissions."
+    },
+    {
+      "category": "python",
+      "question": "What is multiple inheritance?",
+      "answer": "Multiple inheritance allows a class to inherit from more than one parent class."
+    },
+    {
+      "category": "dsa",
+      "question": "What is tabulation in dynamic programming?",
+      "answer": "Tabulation is a bottom-up dynamic programming technique that solves smaller subproblems first and stores their results in a table."
     }
   ]
 }
