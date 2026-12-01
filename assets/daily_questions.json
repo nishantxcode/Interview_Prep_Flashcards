@@ -1,25 +1,50 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "questions": [
     {
-      "category": "os",
-      "question": "What is aging in operating systems?",
-      "answer": "Aging gradually increases the priority of waiting processes to prevent starvation."
+      "category": "oop",
+      "question": "What is the 'has-a' relationship?",
+      "answer": "The 'has-a' relationship represents composition or aggregation where one class contains another."
     },
     {
-      "category": "dbms",
-      "question": "What is the Second Normal Form (2NF)?",
-      "answer": "A relation is in 2NF if it is in 1NF and all non-key attributes are fully functionally dependent on the primary key."
+      "category": "oop",
+      "question": "What is a constructor?",
+      "answer": "A constructor is a special method used to initialize objects when they are created."
     },
     {
-      "category": "dsa",
-      "question": "What is the Find operation in DSU?",
-      "answer": "The Find operation returns the representative element of the set containing a given element."
+      "category": "java",
+      "question": "Java Interview Question 87",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "networking",
-      "question": "What is Congestion Avoidance?",
-      "answer": "Congestion Avoidance is a TCP phase where the congestion window grows linearly to prevent network overload."
+      "question": "What is VLAN?",
+      "answer": "A Virtual Local Area Network (VLAN) logically divides a physical network into separate broadcast domains."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a database in system design?",
+      "answer": "A database is a structured system used to store, retrieve, and manage application data."
+    },
+    {
+      "category": "hr",
+      "question": "Why should we hire you?",
+      "answer": "Highlight your relevant skills, accomplishments, problem-solving ability, and how you can contribute to the company's success."
+    },
+    {
+      "category": "sql",
+      "question": "What is ROLLBACK?",
+      "answer": "ROLLBACK undoes changes made during the current transaction and restores the previous state."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a producer in a messaging system?",
+      "answer": "A producer is a component that generates and publishes messages."
+    },
+    {
+      "category": "os",
+      "question": "What is fragmentation?",
+      "answer": "Fragmentation is the inefficient use of memory caused by allocation and deallocation patterns."
     },
     {
       "category": "python",
@@ -27,79 +52,54 @@
       "answer": "An exception is an event that occurs during program execution and disrupts the normal flow of instructions."
     },
     {
-      "category": "sql",
-      "question": "What is a transaction in SQL?",
-      "answer": "A transaction is a sequence of operations executed as a single logical unit of work."
-    },
-    {
-      "category": "oop",
-      "question": "What is polymorphism?",
-      "answer": "Polymorphism allows objects of different classes to be treated through a common interface while exhibiting different behaviors."
-    },
-    {
-      "category": "oop",
-      "question": "What is a destructor?",
-      "answer": "A destructor is a special method used to release resources when an object is destroyed."
-    },
-    {
-      "category": "networking",
-      "question": "What is flow control in TCP?",
-      "answer": "Flow control prevents a sender from overwhelming a receiver by regulating data transmission rates."
-    },
-    {
-      "category": "system_design",
-      "question": "What is strong consistency?",
-      "answer": "Strong consistency ensures every read returns the most recent write."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 26",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 51",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 90",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "java",
-      "question": "What is a class in Java?",
-      "answer": "A class is a blueprint for creating objects that defines attributes and methods."
+      "category": "dsa",
+      "question": "What is a max heap?",
+      "answer": "A max heap is a heap in which every parent node is greater than or equal to its children."
     },
     {
       "category": "dbms",
-      "question": "What is view serializability?",
-      "answer": "View serializability ensures that transactions produce the same final database state and read values as a serial schedule."
+      "question": "What is total participation?",
+      "answer": "Total participation means every entity must participate in at least one relationship instance."
     },
     {
-      "category": "system_design",
-      "question": "What is write-through caching?",
-      "answer": "Write-through caching updates the cache and database simultaneously whenever data is written."
-    },
-    {
-      "category": "os",
-      "question": "What is segmentation?",
-      "answer": "Segmentation is a memory management technique that divides memory into variable-sized logical segments."
+      "category": "hr",
+      "question": "HR Interview Question 100",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "sql",
-      "question": "What is DCL in SQL?",
-      "answer": "Data Control Language (DCL) consists of commands used to control database permissions."
-    },
-    {
-      "category": "python",
-      "question": "What is multiple inheritance?",
-      "answer": "Multiple inheritance allows a class to inherit from more than one parent class."
+      "question": "What is COMMIT?",
+      "answer": "COMMIT permanently saves all changes made during the current transaction."
     },
     {
       "category": "dsa",
-      "question": "What is tabulation in dynamic programming?",
-      "answer": "Tabulation is a bottom-up dynamic programming technique that solves smaller subproblems first and stores their results in a table."
+      "question": "What is linear probing?",
+      "answer": "Linear probing is an open addressing technique that checks the next available slot sequentially when a collision occurs."
+    },
+    {
+      "category": "networking",
+      "question": "Why is DNS required?",
+      "answer": "DNS allows users to access resources using domain names instead of numerical IP addresses."
+    },
+    {
+      "category": "python",
+      "question": "What is AsyncIO?",
+      "answer": "AsyncIO is Python's built-in framework for writing concurrent asynchronous programs using an event loop."
+    },
+    {
+      "category": "java",
+      "question": "What is the this keyword?",
+      "answer": "The this keyword refers to the current object instance."
+    },
+    {
+      "category": "dbms",
+      "question": "What is entity integrity?",
+      "answer": "Entity integrity ensures that primary key values are unique and never NULL."
+    },
+    {
+      "category": "os",
+      "question": "What is process scheduling?",
+      "answer": "Process scheduling is the mechanism by which the operating system selects a process for CPU execution."
     }
   ]
 }
