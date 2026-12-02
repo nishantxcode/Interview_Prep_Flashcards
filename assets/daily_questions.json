@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "questions": [
     {
-      "category": "oop",
-      "question": "What is the 'has-a' relationship?",
-      "answer": "The 'has-a' relationship represents composition or aggregation where one class contains another."
-    },
-    {
-      "category": "oop",
-      "question": "What is a constructor?",
-      "answer": "A constructor is a special method used to initialize objects when they are created."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 87",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
       "category": "networking",
-      "question": "What is VLAN?",
-      "answer": "A Virtual Local Area Network (VLAN) logically divides a physical network into separate broadcast domains."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a database in system design?",
-      "answer": "A database is a structured system used to store, retrieve, and manage application data."
-    },
-    {
-      "category": "hr",
-      "question": "Why should we hire you?",
-      "answer": "Highlight your relevant skills, accomplishments, problem-solving ability, and how you can contribute to the company's success."
-    },
-    {
-      "category": "sql",
-      "question": "What is ROLLBACK?",
-      "answer": "ROLLBACK undoes changes made during the current transaction and restores the previous state."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a producer in a messaging system?",
-      "answer": "A producer is a component that generates and publishes messages."
+      "question": "What is UDP?",
+      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
     },
     {
       "category": "os",
-      "question": "What is fragmentation?",
-      "answer": "Fragmentation is the inefficient use of memory caused by allocation and deallocation patterns."
+      "question": "What is memory management?",
+      "answer": "Memory management is the operating system function responsible for allocating, tracking, and deallocating memory resources."
     },
     {
-      "category": "python",
-      "question": "What is an exception in Python?",
-      "answer": "An exception is an event that occurs during program execution and disrupts the normal flow of instructions."
+      "category": "oop",
+      "question": "What is a parameterized constructor?",
+      "answer": "A parameterized constructor accepts arguments to initialize object state."
+    },
+    {
+      "category": "sql",
+      "question": "What is query optimization?",
+      "answer": "Query optimization is the process of selecting the most efficient strategy for executing a SQL query."
     },
     {
       "category": "dsa",
-      "question": "What is a max heap?",
-      "answer": "A max heap is a heap in which every parent node is greater than or equal to its children."
+      "question": "What is a tree?",
+      "answer": "A tree is a hierarchical data structure consisting of nodes connected by edges with a single root node."
     },
     {
-      "category": "dbms",
-      "question": "What is total participation?",
-      "answer": "Total participation means every entity must participate in at least one relationship instance."
+      "category": "dsa",
+      "question": "What is the primary difference between BFS and DFS?",
+      "answer": "BFS explores nodes level by level using a queue, whereas DFS explores deeply along a path using recursion or a stack."
+    },
+    {
+      "category": "system_design",
+      "question": "Why is rate limiting important?",
+      "answer": "It prevents abuse, protects backend resources, and improves system stability."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 100",
+      "question": "HR Interview Question 91",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "sql",
-      "question": "What is COMMIT?",
-      "answer": "COMMIT permanently saves all changes made during the current transaction."
-    },
-    {
-      "category": "dsa",
-      "question": "What is linear probing?",
-      "answer": "Linear probing is an open addressing technique that checks the next available slot sequentially when a collision occurs."
-    },
-    {
       "category": "networking",
-      "question": "Why is DNS required?",
-      "answer": "DNS allows users to access resources using domain names instead of numerical IP addresses."
+      "question": "What is Fast Retransmit?",
+      "answer": "Fast Retransmit is a TCP mechanism that retransmits a lost packet after receiving multiple duplicate acknowledgments."
     },
     {
       "category": "python",
-      "question": "What is AsyncIO?",
-      "answer": "AsyncIO is Python's built-in framework for writing concurrent asynchronous programs using an event loop."
-    },
-    {
-      "category": "java",
-      "question": "What is the this keyword?",
-      "answer": "The this keyword refers to the current object instance."
-    },
-    {
-      "category": "dbms",
-      "question": "What is entity integrity?",
-      "answer": "Entity integrity ensures that primary key values are unique and never NULL."
+      "question": "What is a context manager in Python?",
+      "answer": "A context manager manages resources automatically and is commonly used with the with statement."
     },
     {
       "category": "os",
-      "question": "What is process scheduling?",
-      "answer": "Process scheduling is the mechanism by which the operating system selects a process for CPU execution."
+      "question": "What is a page fault?",
+      "answer": "A page fault occurs when a process attempts to access a page that is not currently loaded into physical memory."
+    },
+    {
+      "category": "dbms",
+      "question": "What are insertion anomalies?",
+      "answer": "Insertion anomalies occur when certain data cannot be inserted without the presence of other unrelated data."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a Circuit Breaker pattern?",
+      "answer": "The Circuit Breaker pattern prevents repeated calls to failing services and allows systems to recover gracefully."
+    },
+    {
+      "category": "oop",
+      "question": "Can a class implement multiple interfaces?",
+      "answer": "Yes, a class can implement multiple interfaces."
+    },
+    {
+      "category": "dbms",
+      "question": "What is Two-Phase Locking (2PL)?",
+      "answer": "Two-Phase Locking is a concurrency control protocol consisting of a growing phase and a shrinking phase."
+    },
+    {
+      "category": "sql",
+      "question": "What is an index in SQL?",
+      "answer": "An index is a database object that improves the speed of data retrieval operations."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 96",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "python",
+      "question": "What are keyword arguments?",
+      "answer": "Keyword arguments are passed using parameter names, allowing arguments to be supplied in any order."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 48",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 43",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     }
   ]
 }
