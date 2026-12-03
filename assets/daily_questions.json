@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "questions": [
     {
       "category": "networking",
-      "question": "What is UDP?",
-      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
+      "question": "What is the difference between IDS and IPS?",
+      "answer": "An IDS detects and reports attacks, whereas an IPS detects and actively prevents them."
     },
     {
-      "category": "os",
-      "question": "What is memory management?",
-      "answer": "Memory management is the operating system function responsible for allocating, tracking, and deallocating memory resources."
-    },
-    {
-      "category": "oop",
-      "question": "What is a parameterized constructor?",
-      "answer": "A parameterized constructor accepts arguments to initialize object state."
-    },
-    {
-      "category": "sql",
-      "question": "What is query optimization?",
-      "answer": "Query optimization is the process of selecting the most efficient strategy for executing a SQL query."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a tree?",
-      "answer": "A tree is a hierarchical data structure consisting of nodes connected by edges with a single root node."
-    },
-    {
-      "category": "dsa",
-      "question": "What is the primary difference between BFS and DFS?",
-      "answer": "BFS explores nodes level by level using a queue, whereas DFS explores deeply along a path using recursion or a stack."
-    },
-    {
-      "category": "system_design",
-      "question": "Why is rate limiting important?",
-      "answer": "It prevents abuse, protects backend resources, and improves system stability."
+      "category": "java",
+      "question": "Java Interview Question 80",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 91",
+      "question": "HR Interview Question 80",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "sql",
+      "question": "What is a materialized view?",
+      "answer": "A materialized view stores the query result physically and can improve query performance."
+    },
+    {
+      "category": "os",
+      "question": "What is multiprocessing?",
+      "answer": "Multiprocessing is the use of multiple CPUs or processor cores to execute processes concurrently."
+    },
+    {
+      "category": "python",
+      "question": "What is the difference between an iterable and an iterator?",
+      "answer": "An iterable can produce an iterator, whereas an iterator keeps track of iteration state and yields values one at a time."
+    },
+    {
+      "category": "sql",
+      "question": "What are the key factors for SQL performance tuning?",
+      "answer": "Proper indexing, optimized queries, efficient joins, partitioning, updated statistics, and execution plan analysis."
+    },
+    {
+      "category": "system_design",
+      "question": "What is eventual consistency in distributed databases?",
+      "answer": "Eventual consistency ensures that all replicas will eventually contain the same data after updates propagate."
+    },
+    {
+      "category": "os",
+      "question": "What is deadlock prevention?",
+      "answer": "Deadlock prevention ensures that at least one of the necessary conditions for deadlock never occurs."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a shard key?",
+      "answer": "A shard key is the attribute used to determine which shard stores a particular record."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 63",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "oop",
+      "question": "What is data hiding?",
+      "answer": "Data hiding is the practice of restricting direct access to object data through access modifiers."
+    },
+    {
+      "category": "python",
+      "question": "Is Python compiled or interpreted?",
+      "answer": "Python is primarily interpreted, although it compiles source code into bytecode before execution by the Python Virtual Machine."
+    },
+    {
+      "category": "dsa",
+      "question": "Which sorting algorithms use divide and conquer?",
+      "answer": "Merge Sort and Quick Sort are classic divide-and-conquer sorting algorithms."
+    },
+    {
+      "category": "dbms",
+      "question": "What are the advantages of a DBMS?",
+      "answer": "Reduced data redundancy, improved data consistency, security, concurrency control, backup and recovery, and data sharing."
+    },
+    {
+      "category": "oop",
+      "question": "What is method overloading?",
+      "answer": "Method overloading allows multiple methods with the same name but different parameter lists in the same class."
+    },
+    {
+      "category": "dsa",
+      "question": "How can collisions be resolved in a hash table?",
+      "answer": "Common collision resolution techniques include chaining and open addressing."
     },
     {
       "category": "networking",
-      "question": "What is Fast Retransmit?",
-      "answer": "Fast Retransmit is a TCP mechanism that retransmits a lost packet after receiving multiple duplicate acknowledgments."
-    },
-    {
-      "category": "python",
-      "question": "What is a context manager in Python?",
-      "answer": "A context manager manages resources automatically and is commonly used with the with statement."
-    },
-    {
-      "category": "os",
-      "question": "What is a page fault?",
-      "answer": "A page fault occurs when a process attempts to access a page that is not currently loaded into physical memory."
-    },
-    {
-      "category": "dbms",
-      "question": "What are insertion anomalies?",
-      "answer": "Insertion anomalies occur when certain data cannot be inserted without the presence of other unrelated data."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a Circuit Breaker pattern?",
-      "answer": "The Circuit Breaker pattern prevents repeated calls to failing services and allows systems to recover gracefully."
-    },
-    {
-      "category": "oop",
-      "question": "Can a class implement multiple interfaces?",
-      "answer": "Yes, a class can implement multiple interfaces."
-    },
-    {
-      "category": "dbms",
-      "question": "What is Two-Phase Locking (2PL)?",
-      "answer": "Two-Phase Locking is a concurrency control protocol consisting of a growing phase and a shrinking phase."
-    },
-    {
-      "category": "sql",
-      "question": "What is an index in SQL?",
-      "answer": "An index is a database object that improves the speed of data retrieval operations."
+      "question": "What is the default port number for HTTP?",
+      "answer": "The default port number for HTTP is 80."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 96",
+      "question": "HR Interview Question 87",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "python",
-      "question": "What are keyword arguments?",
-      "answer": "Keyword arguments are passed using parameter names, allowing arguments to be supplied in any order."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 48",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 43",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+      "category": "dbms",
+      "question": "What are deletion anomalies?",
+      "answer": "Deletion anomalies occur when deleting data unintentionally removes additional useful information."
     }
   ]
 }
