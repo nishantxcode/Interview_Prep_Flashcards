@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "questions": [
     {
-      "category": "networking",
-      "question": "What is the difference between IDS and IPS?",
-      "answer": "An IDS detects and reports attacks, whereas an IPS detects and actively prevents them."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 80",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
       "category": "hr",
-      "question": "HR Interview Question 80",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "sql",
-      "question": "What is a materialized view?",
-      "answer": "A materialized view stores the query result physically and can improve query performance."
-    },
-    {
-      "category": "os",
-      "question": "What is multiprocessing?",
-      "answer": "Multiprocessing is the use of multiple CPUs or processor cores to execute processes concurrently."
-    },
-    {
-      "category": "python",
-      "question": "What is the difference between an iterable and an iterator?",
-      "answer": "An iterable can produce an iterator, whereas an iterator keeps track of iteration state and yields values one at a time."
-    },
-    {
-      "category": "sql",
-      "question": "What are the key factors for SQL performance tuning?",
-      "answer": "Proper indexing, optimized queries, efficient joins, partitioning, updated statistics, and execution plan analysis."
-    },
-    {
-      "category": "system_design",
-      "question": "What is eventual consistency in distributed databases?",
-      "answer": "Eventual consistency ensures that all replicas will eventually contain the same data after updates propagate."
-    },
-    {
-      "category": "os",
-      "question": "What is deadlock prevention?",
-      "answer": "Deadlock prevention ensures that at least one of the necessary conditions for deadlock never occurs."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a shard key?",
-      "answer": "A shard key is the attribute used to determine which shard stores a particular record."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 63",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "oop",
-      "question": "What is data hiding?",
-      "answer": "Data hiding is the practice of restricting direct access to object data through access modifiers."
-    },
-    {
-      "category": "python",
-      "question": "Is Python compiled or interpreted?",
-      "answer": "Python is primarily interpreted, although it compiles source code into bytecode before execution by the Python Virtual Machine."
-    },
-    {
-      "category": "dsa",
-      "question": "Which sorting algorithms use divide and conquer?",
-      "answer": "Merge Sort and Quick Sort are classic divide-and-conquer sorting algorithms."
-    },
-    {
-      "category": "dbms",
-      "question": "What are the advantages of a DBMS?",
-      "answer": "Reduced data redundancy, improved data consistency, security, concurrency control, backup and recovery, and data sharing."
-    },
-    {
-      "category": "oop",
-      "question": "What is method overloading?",
-      "answer": "Method overloading allows multiple methods with the same name but different parameter lists in the same class."
-    },
-    {
-      "category": "dsa",
-      "question": "How can collisions be resolved in a hash table?",
-      "answer": "Common collision resolution techniques include chaining and open addressing."
-    },
-    {
-      "category": "networking",
-      "question": "What is the default port number for HTTP?",
-      "answer": "The default port number for HTTP is 80."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 87",
+      "question": "HR Interview Question 26",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "dbms",
-      "question": "What are deletion anomalies?",
-      "answer": "Deletion anomalies occur when deleting data unintentionally removes additional useful information."
+      "question": "Why is normalization important?",
+      "answer": "Normalization reduces data redundancy, prevents anomalies, and improves consistency."
+    },
+    {
+      "category": "sql",
+      "question": "What is DCL in SQL?",
+      "answer": "Data Control Language (DCL) consists of commands used to control database permissions."
+    },
+    {
+      "category": "python",
+      "question": "What is multithreading in Python?",
+      "answer": "Multithreading allows multiple threads to execute concurrently within the same process."
+    },
+    {
+      "category": "python",
+      "question": "What are the different types of operators in Python?",
+      "answer": "Arithmetic, comparison, logical, assignment, bitwise, identity, and membership operators."
+    },
+    {
+      "category": "system_design",
+      "question": "What is fault tolerance?",
+      "answer": "Fault tolerance is the ability of a system to continue operating even when some components fail."
+    },
+    {
+      "category": "os",
+      "question": "Why is context switching considered overhead?",
+      "answer": "Because CPU time is spent saving and restoring process states rather than executing useful work."
+    },
+    {
+      "category": "networking",
+      "question": "What is PAT?",
+      "answer": "Port Address Translation (PAT) is a type of NAT that maps multiple private IP addresses to a single public IP using different port numbers."
+    },
+    {
+      "category": "os",
+      "question": "What is turnaround time?",
+      "answer": "Turnaround time is the total time taken from process submission to process completion."
+    },
+    {
+      "category": "dbms",
+      "question": "What are Armstrong's Axioms?",
+      "answer": "Armstrong's Axioms are a set of inference rules used to derive all functional dependencies from a given set of dependencies."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 83",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "dsa",
+      "question": "What is the Union operation in DSU?",
+      "answer": "The Union operation merges two disjoint sets into a single set."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 85",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "oop",
+      "question": "What is the Strategy pattern?",
+      "answer": "The Strategy pattern defines a family of algorithms and allows them to be selected dynamically at runtime."
+    },
+    {
+      "category": "java",
+      "question": "What is the default constructor?",
+      "answer": "A default constructor is automatically provided by the compiler when no constructor is explicitly defined."
+    },
+    {
+      "category": "sql",
+      "question": "What is TCL in SQL?",
+      "answer": "Transaction Control Language (TCL) manages database transactions."
+    },
+    {
+      "category": "system_design",
+      "question": "What is Partition Tolerance in CAP?",
+      "answer": "Partition Tolerance means the system continues operating despite communication failures between nodes."
+    },
+    {
+      "category": "networking",
+      "question": "What is UDP?",
+      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
+    },
+    {
+      "category": "oop",
+      "question": "What is a public access modifier?",
+      "answer": "A public member can be accessed from anywhere in the program."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a Red-Black Tree?",
+      "answer": "A Red-Black Tree is a self-balancing Binary Search Tree that maintains balance using node colors and specific properties."
     }
   ]
 }
