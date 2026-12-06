@@ -1,80 +1,65 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "questions": [
     {
-      "category": "hr",
-      "question": "HR Interview Question 26",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "dbms",
-      "question": "Why is normalization important?",
-      "answer": "Normalization reduces data redundancy, prevents anomalies, and improves consistency."
-    },
-    {
-      "category": "sql",
-      "question": "What is DCL in SQL?",
-      "answer": "Data Control Language (DCL) consists of commands used to control database permissions."
-    },
-    {
-      "category": "python",
-      "question": "What is multithreading in Python?",
-      "answer": "Multithreading allows multiple threads to execute concurrently within the same process."
-    },
-    {
-      "category": "python",
-      "question": "What are the different types of operators in Python?",
-      "answer": "Arithmetic, comparison, logical, assignment, bitwise, identity, and membership operators."
-    },
-    {
-      "category": "system_design",
-      "question": "What is fault tolerance?",
-      "answer": "Fault tolerance is the ability of a system to continue operating even when some components fail."
-    },
-    {
-      "category": "os",
-      "question": "Why is context switching considered overhead?",
-      "answer": "Because CPU time is spent saving and restoring process states rather than executing useful work."
-    },
-    {
-      "category": "networking",
-      "question": "What is PAT?",
-      "answer": "Port Address Translation (PAT) is a type of NAT that maps multiple private IP addresses to a single public IP using different port numbers."
-    },
-    {
-      "category": "os",
-      "question": "What is turnaround time?",
-      "answer": "Turnaround time is the total time taken from process submission to process completion."
-    },
-    {
-      "category": "dbms",
-      "question": "What are Armstrong's Axioms?",
-      "answer": "Armstrong's Axioms are a set of inference rules used to derive all functional dependencies from a given set of dependencies."
-    },
-    {
       "category": "java",
-      "question": "Java Interview Question 83",
+      "question": "Java Interview Question 81",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "dsa",
-      "question": "What is the Union operation in DSU?",
-      "answer": "The Union operation merges two disjoint sets into a single set."
+      "question": "What are the two key properties required for dynamic programming?",
+      "answer": "Optimal substructure and overlapping subproblems."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 85",
+      "question": "HR Interview Question 48",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 72",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "oop",
-      "question": "What is the Strategy pattern?",
-      "answer": "The Strategy pattern defines a family of algorithms and allows them to be selected dynamically at runtime."
+      "question": "What is object identity?",
+      "answer": "Object identity refers to the unique existence of an object in memory regardless of its state."
+    },
+    {
+      "category": "python",
+      "question": "What is a virtual environment in Python?",
+      "answer": "A virtual environment is an isolated environment used to manage project-specific dependencies."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a clustered index?",
+      "answer": "A clustered index determines the physical order of data rows in a table."
+    },
+    {
+      "category": "os",
+      "question": "What is non-preemptive scheduling?",
+      "answer": "Non-preemptive scheduling allows a process to keep the CPU until it voluntarily releases it or terminates."
+    },
+    {
+      "category": "system_design",
+      "question": "What is latency?",
+      "answer": "Latency is the time taken for a request to travel from a client to a server and back."
+    },
+    {
+      "category": "networking",
+      "question": "Why is DNS required?",
+      "answer": "DNS allows users to access resources using domain names instead of numerical IP addresses."
     },
     {
       "category": "java",
-      "question": "What is the default constructor?",
-      "answer": "A default constructor is automatically provided by the compiler when no constructor is explicitly defined."
+      "question": "What is JDK?",
+      "answer": "The Java Development Kit (JDK) is a software package that contains tools required for developing Java applications."
+    },
+    {
+      "category": "networking",
+      "question": "What is Quality of Service (QoS)?",
+      "answer": "Quality of Service (QoS) is a set of techniques used to prioritize network traffic and ensure performance requirements."
     },
     {
       "category": "sql",
@@ -83,23 +68,38 @@
     },
     {
       "category": "system_design",
-      "question": "What is Partition Tolerance in CAP?",
-      "answer": "Partition Tolerance means the system continues operating despite communication failures between nodes."
+      "question": "What is the Database per Service pattern?",
+      "answer": "The Database per Service pattern gives each microservice ownership of its own database."
     },
     {
-      "category": "networking",
-      "question": "What is UDP?",
-      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
+      "category": "python",
+      "question": "What are positional arguments?",
+      "answer": "Positional arguments are assigned to parameters based on their order in the function call."
     },
     {
-      "category": "oop",
-      "question": "What is a public access modifier?",
-      "answer": "A public member can be accessed from anywhere in the program."
+      "category": "dbms",
+      "question": "What is a tuple?",
+      "answer": "A tuple is a single row in a relational table representing one record."
+    },
+    {
+      "category": "os",
+      "question": "What is a binary semaphore?",
+      "answer": "A binary semaphore can have only two values, typically 0 and 1, and is often used for mutual exclusion."
+    },
+    {
+      "category": "sql",
+      "question": "What is UNION in SQL?",
+      "answer": "UNION combines the results of two or more SELECT statements and removes duplicates."
     },
     {
       "category": "dsa",
-      "question": "What is a Red-Black Tree?",
-      "answer": "A Red-Black Tree is a self-balancing Binary Search Tree that maintains balance using node colors and specific properties."
+      "question": "What is a Trie?",
+      "answer": "A Trie is a tree-like data structure used to store and retrieve strings efficiently based on their prefixes."
+    },
+    {
+      "category": "oop",
+      "question": "What is MVC architecture?",
+      "answer": "Model-View-Controller is a design pattern that separates application logic, user interface, and user input handling."
     }
   ]
 }
