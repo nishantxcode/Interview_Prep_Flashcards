@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "questions": [
     {
+      "category": "system_design",
+      "question": "What is quorum-based replication?",
+      "answer": "Quorum-based replication requires a minimum number of nodes to participate in read or write operations."
+    },
+    {
+      "category": "dsa",
+      "question": "Why are Red-Black Trees preferred in many standard libraries?",
+      "answer": "They provide guaranteed O(log n) operations while requiring fewer rotations than AVL trees."
+    },
+    {
+      "category": "os",
+      "question": "What is an Operating System?",
+      "answer": "An Operating System is system software that manages hardware resources and provides services for application programs."
+    },
+    {
       "category": "java",
-      "question": "Java Interview Question 81",
+      "question": "Java Interview Question 74",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
-      "category": "dsa",
-      "question": "What are the two key properties required for dynamic programming?",
-      "answer": "Optimal substructure and overlapping subproblems."
+      "category": "python",
+      "question": "What is exception handling in Python?",
+      "answer": "Exception handling is a mechanism used to handle runtime errors gracefully without terminating the program."
     },
     {
-      "category": "hr",
-      "question": "HR Interview Question 48",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 72",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+      "category": "sql",
+      "question": "What is the LAG() function?",
+      "answer": "LAG() accesses data from a previous row without using a self-join."
     },
     {
       "category": "oop",
-      "question": "What is object identity?",
-      "answer": "Object identity refers to the unique existence of an object in memory regardless of its state."
-    },
-    {
-      "category": "python",
-      "question": "What is a virtual environment in Python?",
-      "answer": "A virtual environment is an isolated environment used to manage project-specific dependencies."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a clustered index?",
-      "answer": "A clustered index determines the physical order of data rows in a table."
+      "question": "What are access modifiers in OOP?",
+      "answer": "Access modifiers control the visibility and accessibility of classes, methods, and variables."
     },
     {
       "category": "os",
-      "question": "What is non-preemptive scheduling?",
-      "answer": "Non-preemptive scheduling allows a process to keep the CPU until it voluntarily releases it or terminates."
-    },
-    {
-      "category": "system_design",
-      "question": "What is latency?",
-      "answer": "Latency is the time taken for a request to travel from a client to a server and back."
-    },
-    {
-      "category": "networking",
-      "question": "Why is DNS required?",
-      "answer": "DNS allows users to access resources using domain names instead of numerical IP addresses."
+      "question": "What is the FIFO page replacement algorithm?",
+      "answer": "FIFO replaces the page that has been in memory the longest."
     },
     {
       "category": "java",
-      "question": "What is JDK?",
-      "answer": "The Java Development Kit (JDK) is a software package that contains tools required for developing Java applications."
+      "question": "Java Interview Question 95",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "networking",
-      "question": "What is Quality of Service (QoS)?",
-      "answer": "Quality of Service (QoS) is a set of techniques used to prioritize network traffic and ensure performance requirements."
-    },
-    {
-      "category": "sql",
-      "question": "What is TCL in SQL?",
-      "answer": "Transaction Control Language (TCL) manages database transactions."
-    },
-    {
-      "category": "system_design",
-      "question": "What is the Database per Service pattern?",
-      "answer": "The Database per Service pattern gives each microservice ownership of its own database."
-    },
-    {
-      "category": "python",
-      "question": "What are positional arguments?",
-      "answer": "Positional arguments are assigned to parameters based on their order in the function call."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a tuple?",
-      "answer": "A tuple is a single row in a relational table representing one record."
-    },
-    {
-      "category": "os",
-      "question": "What is a binary semaphore?",
-      "answer": "A binary semaphore can have only two values, typically 0 and 1, and is often used for mutual exclusion."
-    },
-    {
-      "category": "sql",
-      "question": "What is UNION in SQL?",
-      "answer": "UNION combines the results of two or more SELECT statements and removes duplicates."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a Trie?",
-      "answer": "A Trie is a tree-like data structure used to store and retrieve strings efficiently based on their prefixes."
+      "question": "What is RIP?",
+      "answer": "Routing Information Protocol (RIP) is a distance-vector routing protocol that uses hop count as its metric."
     },
     {
       "category": "oop",
-      "question": "What is MVC architecture?",
-      "answer": "Model-View-Controller is a design pattern that separates application logic, user interface, and user input handling."
+      "question": "What is the 'is-a' relationship?",
+      "answer": "The 'is-a' relationship represents inheritance where a subclass is a specialized version of a superclass."
+    },
+    {
+      "category": "sql",
+      "question": "What are the advantages of stored procedures?",
+      "answer": "Stored procedures improve performance, security, code reuse, and maintainability."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 24",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "hr",
+      "question": "What is your greatest professional achievement?",
+      "answer": "Share a measurable accomplishment and explain the impact it created."
+    },
+    {
+      "category": "python",
+      "question": "What is a local variable?",
+      "answer": "A local variable is defined inside a function and is accessible only within that function."
+    },
+    {
+      "category": "system_design",
+      "question": "What is the difference between monolithic and microservices architectures?",
+      "answer": "Monolithic applications are deployed as a single unit, whereas microservices are independently deployable services."
+    },
+    {
+      "category": "dbms",
+      "question": "What are the disadvantages of excessive normalization?",
+      "answer": "Excessive normalization can increase the number of joins required, potentially reducing query performance."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a lock in DBMS?",
+      "answer": "A lock is a mechanism used to control concurrent access to data items."
+    },
+    {
+      "category": "networking",
+      "question": "What is a proxy server?",
+      "answer": "A proxy server acts as an intermediary between clients and servers, forwarding requests and responses."
+    },
+    {
+      "category": "dsa",
+      "question": "What is preorder traversal?",
+      "answer": "Preorder traversal visits the root node first, then recursively traverses the left subtree and the right subtree."
     }
   ]
 }
