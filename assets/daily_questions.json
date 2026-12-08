@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "questions": [
     {
+      "category": "os",
+      "question": "What is starvation in Priority Scheduling?",
+      "answer": "Starvation occurs when low-priority processes wait indefinitely because higher-priority processes keep arriving."
+    },
+    {
+      "category": "oop",
+      "question": "What is an immutable object?",
+      "answer": "An immutable object is an object whose state cannot be modified after creation."
+    },
+    {
       "category": "system_design",
-      "question": "What is quorum-based replication?",
-      "answer": "Quorum-based replication requires a minimum number of nodes to participate in read or write operations."
+      "question": "What are the challenges of distributed systems?",
+      "answer": "Network failures, consistency issues, latency, synchronization, and operational complexity."
     },
     {
       "category": "dsa",
-      "question": "Why are Red-Black Trees preferred in many standard libraries?",
-      "answer": "They provide guaranteed O(log n) operations while requiring fewer rotations than AVL trees."
-    },
-    {
-      "category": "os",
-      "question": "What is an Operating System?",
-      "answer": "An Operating System is system software that manages hardware resources and provides services for application programs."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 74",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "python",
-      "question": "What is exception handling in Python?",
-      "answer": "Exception handling is a mechanism used to handle runtime errors gracefully without terminating the program."
-    },
-    {
-      "category": "sql",
-      "question": "What is the LAG() function?",
-      "answer": "LAG() accesses data from a previous row without using a self-join."
-    },
-    {
-      "category": "oop",
-      "question": "What are access modifiers in OOP?",
-      "answer": "Access modifiers control the visibility and accessibility of classes, methods, and variables."
-    },
-    {
-      "category": "os",
-      "question": "What is the FIFO page replacement algorithm?",
-      "answer": "FIFO replaces the page that has been in memory the longest."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 95",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "networking",
-      "question": "What is RIP?",
-      "answer": "Routing Information Protocol (RIP) is a distance-vector routing protocol that uses hop count as its metric."
-    },
-    {
-      "category": "oop",
-      "question": "What is the 'is-a' relationship?",
-      "answer": "The 'is-a' relationship represents inheritance where a subclass is a specialized version of a superclass."
-    },
-    {
-      "category": "sql",
-      "question": "What are the advantages of stored procedures?",
-      "answer": "Stored procedures improve performance, security, code reuse, and maintainability."
+      "question": "What is Kruskal's algorithm?",
+      "answer": "Kruskal's algorithm builds a Minimum Spanning Tree by repeatedly selecting the smallest edge that does not form a cycle."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 24",
+      "question": "HR Interview Question 27",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "hr",
-      "question": "What is your greatest professional achievement?",
-      "answer": "Share a measurable accomplishment and explain the impact it created."
-    },
-    {
       "category": "python",
-      "question": "What is a local variable?",
-      "answer": "A local variable is defined inside a function and is accessible only within that function."
+      "question": "What is the difference between a list and a set?",
+      "answer": "Lists allow duplicates and maintain order, whereas sets store unique elements and are unordered."
     },
     {
-      "category": "system_design",
-      "question": "What is the difference between monolithic and microservices architectures?",
-      "answer": "Monolithic applications are deployed as a single unit, whereas microservices are independently deployable services."
-    },
-    {
-      "category": "dbms",
-      "question": "What are the disadvantages of excessive normalization?",
-      "answer": "Excessive normalization can increase the number of joins required, potentially reducing query performance."
+      "category": "java",
+      "question": "What is method overriding?",
+      "answer": "Method overriding occurs when a subclass provides a specific implementation of a method defined in the parent class."
     },
     {
       "category": "dbms",
-      "question": "What is a lock in DBMS?",
-      "answer": "A lock is a mechanism used to control concurrent access to data items."
-    },
-    {
-      "category": "networking",
-      "question": "What is a proxy server?",
-      "answer": "A proxy server acts as an intermediary between clients and servers, forwarding requests and responses."
+      "question": "What is a transaction in DBMS?",
+      "answer": "A transaction is a sequence of database operations treated as a single logical unit of work."
     },
     {
       "category": "dsa",
-      "question": "What is preorder traversal?",
-      "answer": "Preorder traversal visits the root node first, then recursively traverses the left subtree and the right subtree."
+      "question": "What is a min heap?",
+      "answer": "A min heap is a heap in which every parent node is less than or equal to its children."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 32",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "system_design",
+      "question": "Why is caching used?",
+      "answer": "Caching reduces latency, decreases database load, and improves application performance."
+    },
+    {
+      "category": "oop",
+      "question": "What is an object?",
+      "answer": "An object is an instance of a class that contains state (attributes) and behavior (methods)."
+    },
+    {
+      "category": "sql",
+      "question": "What is a primary key constraint?",
+      "answer": "A primary key uniquely identifies each row in a table and cannot contain NULL values."
+    },
+    {
+      "category": "sql",
+      "question": "What does MIN() do?",
+      "answer": "MIN() returns the smallest value in a column."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 97",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a relationship in an ER model?",
+      "answer": "A relationship represents an association between two or more entities."
+    },
+    {
+      "category": "networking",
+      "question": "Why is a VPN used?",
+      "answer": "A VPN provides privacy, secure communication, and remote access to private networks."
+    },
+    {
+      "category": "python",
+      "question": "What is the purpose of the import statement?",
+      "answer": "The import statement allows code from modules and packages to be used in a program."
+    },
+    {
+      "category": "networking",
+      "question": "What is the Presentation Layer?",
+      "answer": "The Presentation Layer handles data translation, encryption, and compression."
+    },
+    {
+      "category": "os",
+      "question": "Why are system calls needed?",
+      "answer": "System calls provide a safe interface for applications to access hardware and operating system services."
     }
   ]
 }
