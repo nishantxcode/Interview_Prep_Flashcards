@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "questions": [
     {
-      "category": "os",
-      "question": "What is starvation in Priority Scheduling?",
-      "answer": "Starvation occurs when low-priority processes wait indefinitely because higher-priority processes keep arriving."
+      "category": "networking",
+      "question": "What is the default port number for HTTP?",
+      "answer": "The default port number for HTTP is 80."
     },
     {
-      "category": "oop",
-      "question": "What is an immutable object?",
-      "answer": "An immutable object is an object whose state cannot be modified after creation."
-    },
-    {
-      "category": "system_design",
-      "question": "What are the challenges of distributed systems?",
-      "answer": "Network failures, consistency issues, latency, synchronization, and operational complexity."
-    },
-    {
-      "category": "dsa",
-      "question": "What is Kruskal's algorithm?",
-      "answer": "Kruskal's algorithm builds a Minimum Spanning Tree by repeatedly selecting the smallest edge that does not form a cycle."
+      "category": "sql",
+      "question": "What is the EXISTS operator?",
+      "answer": "EXISTS checks whether a subquery returns any rows."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 27",
+      "question": "HR Interview Question 58",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "networking",
+      "question": "What is an ARP request?",
+      "answer": "An ARP request is a broadcast message asking for the MAC address associated with a specific IP address."
+    },
+    {
+      "category": "oop",
+      "question": "What problem does the Factory pattern solve?",
+      "answer": "It decouples object creation logic from client code and improves extensibility."
     },
     {
       "category": "python",
-      "question": "What is the difference between a list and a set?",
-      "answer": "Lists allow duplicates and maintain order, whereas sets store unique elements and are unordered."
-    },
-    {
-      "category": "java",
-      "question": "What is method overriding?",
-      "answer": "Method overriding occurs when a subclass provides a specific implementation of a method defined in the parent class."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a transaction in DBMS?",
-      "answer": "A transaction is a sequence of database operations treated as a single logical unit of work."
+      "question": "What is a module in Python?",
+      "answer": "A module is a file containing Python code, such as functions, classes, and variables."
     },
     {
       "category": "dsa",
-      "question": "What is a min heap?",
-      "answer": "A min heap is a heap in which every parent node is less than or equal to its children."
+      "question": "What is an adjacency list?",
+      "answer": "An adjacency list represents a graph by storing a list of neighboring vertices for each vertex."
     },
     {
-      "category": "hr",
-      "question": "HR Interview Question 32",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+      "category": "os",
+      "question": "What is the main disadvantage of FCFS scheduling?",
+      "answer": "FCFS suffers from the convoy effect, where short processes wait behind long processes."
     },
     {
-      "category": "system_design",
-      "question": "Why is caching used?",
-      "answer": "Caching reduces latency, decreases database load, and improves application performance."
-    },
-    {
-      "category": "oop",
-      "question": "What is an object?",
-      "answer": "An object is an instance of a class that contains state (attributes) and behavior (methods)."
-    },
-    {
-      "category": "sql",
-      "question": "What is a primary key constraint?",
-      "answer": "A primary key uniquely identifies each row in a table and cannot contain NULL values."
-    },
-    {
-      "category": "sql",
-      "question": "What does MIN() do?",
-      "answer": "MIN() returns the smallest value in a column."
+      "category": "dsa",
+      "question": "What is preorder traversal?",
+      "answer": "Preorder traversal visits the root node first, then recursively traverses the left subtree and the right subtree."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 97",
+      "question": "Java Interview Question 91",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
+      "category": "java",
+      "question": "Java Interview Question 41",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "sql",
+      "question": "What is DCL in SQL?",
+      "answer": "Data Control Language (DCL) consists of commands used to control database permissions."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a web server?",
+      "answer": "A web server handles HTTP requests and serves web content to clients."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 59",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
       "category": "dbms",
-      "question": "What is a relationship in an ER model?",
-      "answer": "A relationship represents an association between two or more entities."
+      "question": "What is the difference between 3NF and BCNF?",
+      "answer": "BCNF is stricter than 3NF and eliminates certain anomalies that may still exist in 3NF."
     },
     {
-      "category": "networking",
-      "question": "Why is a VPN used?",
-      "answer": "A VPN provides privacy, secure communication, and remote access to private networks."
+      "category": "dbms",
+      "question": "What is an attribute?",
+      "answer": "An attribute is a column in a table that represents a property of an entity."
     },
     {
-      "category": "python",
-      "question": "What is the purpose of the import statement?",
-      "answer": "The import statement allows code from modules and packages to be used in a program."
-    },
-    {
-      "category": "networking",
-      "question": "What is the Presentation Layer?",
-      "answer": "The Presentation Layer handles data translation, encryption, and compression."
+      "category": "oop",
+      "question": "What is compile-time polymorphism?",
+      "answer": "Compile-time polymorphism is achieved through method overloading and operator overloading."
     },
     {
       "category": "os",
       "question": "Why are system calls needed?",
       "answer": "System calls provide a safe interface for applications to access hardware and operating system services."
+    },
+    {
+      "category": "python",
+      "question": "What is a set comprehension?",
+      "answer": "A set comprehension is a concise syntax for creating sets from iterables."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a bottleneck in a system?",
+      "answer": "A bottleneck is a component that limits the overall performance or capacity of a system."
     }
   ]
 }
