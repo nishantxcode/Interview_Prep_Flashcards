@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "questions": [
     {
-      "category": "networking",
-      "question": "What is the default port number for HTTP?",
-      "answer": "The default port number for HTTP is 80."
+      "category": "java",
+      "question": "Java Interview Question 48",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "os",
+      "question": "What are the advantages of multithreading?",
+      "answer": "Improved responsiveness, better resource utilization, faster context switching, and increased parallelism."
+    },
+    {
+      "category": "oop",
+      "question": "What is Object-Oriented Programming (OOP)?",
+      "answer": "Object-Oriented Programming is a programming paradigm that organizes software around objects containing data and behavior."
+    },
+    {
+      "category": "dsa",
+      "question": "Give an example of a greedy algorithm.",
+      "answer": "Kruskal's algorithm, Prim's algorithm, Huffman coding, and Activity Selection are classic greedy algorithms."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a load balancer?",
+      "answer": "A load balancer distributes incoming traffic across multiple servers to improve performance and availability."
+    },
+    {
+      "category": "python",
+      "question": "What is a set in Python?",
+      "answer": "A set is an unordered collection of unique elements."
     },
     {
       "category": "sql",
-      "question": "What is the EXISTS operator?",
-      "answer": "EXISTS checks whether a subquery returns any rows."
+      "question": "What is a correlated subquery?",
+      "answer": "A correlated subquery references columns from the outer query and executes once for each row processed by the outer query."
+    },
+    {
+      "category": "networking",
+      "question": "What is RIP?",
+      "answer": "Routing Information Protocol (RIP) is a distance-vector routing protocol that uses hop count as its metric."
+    },
+    {
+      "category": "sql",
+      "question": "What is COMMIT?",
+      "answer": "COMMIT permanently saves all changes made during the current transaction."
+    },
+    {
+      "category": "dbms",
+      "question": "What is serial execution of transactions?",
+      "answer": "Serial execution runs transactions one after another without overlapping."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 58",
+      "question": "HR Interview Question 44",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "networking",
-      "question": "What is an ARP request?",
-      "answer": "An ARP request is a broadcast message asking for the MAC address associated with a specific IP address."
-    },
-    {
-      "category": "oop",
-      "question": "What problem does the Factory pattern solve?",
-      "answer": "It decouples object creation logic from client code and improves extensibility."
-    },
-    {
-      "category": "python",
-      "question": "What is a module in Python?",
-      "answer": "A module is a file containing Python code, such as functions, classes, and variables."
-    },
-    {
-      "category": "dsa",
-      "question": "What is an adjacency list?",
-      "answer": "An adjacency list represents a graph by storing a list of neighboring vertices for each vertex."
+      "question": "What is the congestion window (cwnd)?",
+      "answer": "The congestion window is a TCP parameter that limits the amount of unacknowledged data a sender can transmit."
     },
     {
       "category": "os",
-      "question": "What is the main disadvantage of FCFS scheduling?",
-      "answer": "FCFS suffers from the convoy effect, where short processes wait behind long processes."
+      "question": "What are the requirements of the critical section problem?",
+      "answer": "Mutual exclusion, progress, and bounded waiting."
     },
     {
       "category": "dsa",
-      "question": "What is preorder traversal?",
-      "answer": "Preorder traversal visits the root node first, then recursively traverses the left subtree and the right subtree."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 91",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 41",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "sql",
-      "question": "What is DCL in SQL?",
-      "answer": "Data Control Language (DCL) consists of commands used to control database permissions."
+      "question": "What is level order traversal?",
+      "answer": "Level order traversal visits nodes level by level from top to bottom using a queue."
     },
     {
       "category": "system_design",
-      "question": "What is a web server?",
-      "answer": "A web server handles HTTP requests and serves web content to clients."
+      "question": "Why is consistent hashing used?",
+      "answer": "It reduces rebalancing overhead and improves scalability in distributed systems."
+    },
+    {
+      "category": "python",
+      "question": "What is the difference between a list and a set?",
+      "answer": "Lists allow duplicates and maintain order, whereas sets store unique elements and are unordered."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a non-trivial functional dependency?",
+      "answer": "A functional dependency is non-trivial when the dependent attribute is not a subset of the determinant attribute."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 58",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 59",
+      "question": "HR Interview Question 60",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "dbms",
-      "question": "What is the difference between 3NF and BCNF?",
-      "answer": "BCNF is stricter than 3NF and eliminates certain anomalies that may still exist in 3NF."
-    },
-    {
-      "category": "dbms",
-      "question": "What is an attribute?",
-      "answer": "An attribute is a column in a table that represents a property of an entity."
-    },
-    {
       "category": "oop",
-      "question": "What is compile-time polymorphism?",
-      "answer": "Compile-time polymorphism is achieved through method overloading and operator overloading."
-    },
-    {
-      "category": "os",
-      "question": "Why are system calls needed?",
-      "answer": "System calls provide a safe interface for applications to access hardware and operating system services."
-    },
-    {
-      "category": "python",
-      "question": "What is a set comprehension?",
-      "answer": "A set comprehension is a concise syntax for creating sets from iterables."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a bottleneck in a system?",
-      "answer": "A bottleneck is a component that limits the overall performance or capacity of a system."
+      "question": "What is loose coupling?",
+      "answer": "Loose coupling means components have minimal dependencies on each other."
     }
   ]
 }
