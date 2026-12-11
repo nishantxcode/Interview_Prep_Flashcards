@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "questions": [
     {
+      "category": "networking",
+      "question": "What is a sliding window?",
+      "answer": "A sliding window is a TCP mechanism used to control the amount of unacknowledged data in transit."
+    },
+    {
+      "category": "oop",
+      "question": "What is the Open/Closed Principle (OCP)?",
+      "answer": "OCP states that software entities should be open for extension but closed for modification."
+    },
+    {
+      "category": "sql",
+      "question": "What is the most commonly used DQL command?",
+      "answer": "SELECT."
+    },
+    {
       "category": "java",
-      "question": "Java Interview Question 48",
+      "question": "Java Interview Question 38",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "system_design",
+      "question": "Why are CDNs used?",
+      "answer": "CDNs reduce latency, improve content delivery speed, and decrease load on origin servers."
+    },
+    {
+      "category": "dsa",
+      "question": "What is space complexity?",
+      "answer": "Space complexity measures the amount of memory an algorithm uses relative to the input size."
+    },
+    {
+      "category": "networking",
+      "question": "What is SSL?",
+      "answer": "Secure Sockets Layer (SSL) is a cryptographic protocol used to secure communication over networks."
+    },
+    {
+      "category": "dsa",
+      "question": "What is an AVL tree?",
+      "answer": "An AVL tree is a self-balancing Binary Search Tree in which the height difference between left and right subtrees is at most one."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 95",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "os",
+      "question": "What is preemptive scheduling?",
+      "answer": "Preemptive scheduling allows the operating system to interrupt a running process and allocate the CPU to another process."
+    },
+    {
+      "category": "python",
+      "question": "What is mutability in Python?",
+      "answer": "Mutability refers to whether an object's state can be modified after creation."
+    },
+    {
+      "category": "sql",
+      "question": "What is the INSERT statement?",
+      "answer": "INSERT is used to add new rows into a table."
+    },
+    {
+      "category": "dbms",
+      "question": "What is specialization in ER modeling?",
+      "answer": "Specialization is the process of creating sub-entities from a higher-level entity based on distinguishing characteristics."
+    },
+    {
+      "category": "system_design",
+      "question": "What is Consistency in CAP?",
+      "answer": "Consistency means all nodes see the same data at the same time after a write operation."
+    },
+    {
+      "category": "hr",
+      "question": "What do you do when you don't know how to solve a problem?",
+      "answer": "Research the issue, break it into smaller parts, seek guidance when necessary, and learn from the experience."
+    },
+    {
+      "category": "python",
+      "question": "When should multiprocessing be preferred over multithreading?",
+      "answer": "Multiprocessing is preferred for CPU-bound tasks because it bypasses the GIL."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a candidate key?",
+      "answer": "A candidate key is a minimal super key with no redundant attributes."
+    },
+    {
+      "category": "oop",
+      "question": "What is the Decorator pattern?",
+      "answer": "The Decorator pattern dynamically adds new behavior to objects without modifying their code."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 40",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "os",
-      "question": "What are the advantages of multithreading?",
-      "answer": "Improved responsiveness, better resource utilization, faster context switching, and increased parallelism."
-    },
-    {
-      "category": "oop",
-      "question": "What is Object-Oriented Programming (OOP)?",
-      "answer": "Object-Oriented Programming is a programming paradigm that organizes software around objects containing data and behavior."
-    },
-    {
-      "category": "dsa",
-      "question": "Give an example of a greedy algorithm.",
-      "answer": "Kruskal's algorithm, Prim's algorithm, Huffman coding, and Activity Selection are classic greedy algorithms."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a load balancer?",
-      "answer": "A load balancer distributes incoming traffic across multiple servers to improve performance and availability."
-    },
-    {
-      "category": "python",
-      "question": "What is a set in Python?",
-      "answer": "A set is an unordered collection of unique elements."
-    },
-    {
-      "category": "sql",
-      "question": "What is a correlated subquery?",
-      "answer": "A correlated subquery references columns from the outer query and executes once for each row processed by the outer query."
-    },
-    {
-      "category": "networking",
-      "question": "What is RIP?",
-      "answer": "Routing Information Protocol (RIP) is a distance-vector routing protocol that uses hop count as its metric."
-    },
-    {
-      "category": "sql",
-      "question": "What is COMMIT?",
-      "answer": "COMMIT permanently saves all changes made during the current transaction."
-    },
-    {
-      "category": "dbms",
-      "question": "What is serial execution of transactions?",
-      "answer": "Serial execution runs transactions one after another without overlapping."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 44",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "networking",
-      "question": "What is the congestion window (cwnd)?",
-      "answer": "The congestion window is a TCP parameter that limits the amount of unacknowledged data a sender can transmit."
-    },
-    {
-      "category": "os",
-      "question": "What are the requirements of the critical section problem?",
-      "answer": "Mutual exclusion, progress, and bounded waiting."
-    },
-    {
-      "category": "dsa",
-      "question": "What is level order traversal?",
-      "answer": "Level order traversal visits nodes level by level from top to bottom using a queue."
-    },
-    {
-      "category": "system_design",
-      "question": "Why is consistent hashing used?",
-      "answer": "It reduces rebalancing overhead and improves scalability in distributed systems."
-    },
-    {
-      "category": "python",
-      "question": "What is the difference between a list and a set?",
-      "answer": "Lists allow duplicates and maintain order, whereas sets store unique elements and are unordered."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a non-trivial functional dependency?",
-      "answer": "A functional dependency is non-trivial when the dependent attribute is not a subset of the determinant attribute."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 58",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 60",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "oop",
-      "question": "What is loose coupling?",
-      "answer": "Loose coupling means components have minimal dependencies on each other."
+      "question": "What is the FIFO page replacement algorithm?",
+      "answer": "FIFO replaces the page that has been in memory the longest."
     }
   ]
 }
