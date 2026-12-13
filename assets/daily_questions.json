@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "questions": [
     {
-      "category": "oop",
-      "question": "Why is composition often preferred over inheritance?",
-      "answer": "Composition provides greater flexibility and avoids tight coupling associated with inheritance hierarchies."
-    },
-    {
-      "category": "java",
-      "question": "What is the JVM?",
-      "answer": "The Java Virtual Machine (JVM) executes Java bytecode and provides platform independence."
-    },
-    {
-      "category": "sql",
-      "question": "What does MAX() do?",
-      "answer": "MAX() returns the largest value in a column."
-    },
-    {
       "category": "dsa",
-      "question": "What is the difference between memoization and tabulation?",
-      "answer": "Memoization is a top-down approach using recursion and caching, while tabulation is a bottom-up approach using iterative computation."
+      "question": "What is level order traversal?",
+      "answer": "Level order traversal visits nodes level by level from top to bottom using a queue."
     },
     {
       "category": "os",
-      "question": "What is the Optimal page replacement algorithm?",
-      "answer": "Optimal page replacement replaces the page that will not be used for the longest time in the future."
-    },
-    {
-      "category": "dbms",
-      "question": "What is Boyce-Codd Normal Form (BCNF)?",
-      "answer": "A relation is in BCNF if every determinant is a candidate key."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 92",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is recursion?",
-      "answer": "Recursion is a programming technique in which a function calls itself to solve smaller instances of a problem."
+      "question": "What is thrashing?",
+      "answer": "Thrashing occurs when the system spends more time handling page faults than executing actual processes."
     },
     {
       "category": "system_design",
-      "question": "What is availability?",
-      "answer": "Availability is the percentage of time a system remains operational and accessible."
+      "question": "What is service discovery?",
+      "answer": "Service discovery is the process of automatically locating services within a distributed system."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 66",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "sql",
+      "question": "What does COUNT() do?",
+      "answer": "COUNT() returns the number of rows matching a specified condition."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a clustered index?",
+      "answer": "A clustered index determines the physical order of data rows in a table."
     },
     {
       "category": "oop",
-      "question": "What are SOLID principles?",
-      "answer": "SOLID is a set of five object-oriented design principles that improve maintainability, scalability, and flexibility."
+      "question": "What is inheritance?",
+      "answer": "Inheritance is a mechanism that allows one class to acquire the properties and methods of another class."
+    },
+    {
+      "category": "sql",
+      "question": "What is the CREATE statement?",
+      "answer": "CREATE is used to create database objects such as tables, views, indexes, and databases."
+    },
+    {
+      "category": "oop",
+      "question": "What is the Builder pattern?",
+      "answer": "The Builder pattern separates object construction from its representation, allowing complex objects to be created step by step."
     },
     {
       "category": "python",
-      "question": "What is the map() function?",
-      "answer": "map() applies a function to every item in an iterable and returns an iterator."
+      "question": "What is the purpose of the try block?",
+      "answer": "The try block contains code that may raise an exception."
+    },
+    {
+      "category": "networking",
+      "question": "What is OSPF?",
+      "answer": "Open Shortest Path First (OSPF) is a link-state routing protocol that calculates shortest paths using Dijkstra's algorithm."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 32",
+      "question": "Java Interview Question 78",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
-      "category": "python",
-      "question": "What is the difference between an iterable and an iterator?",
-      "answer": "An iterable can produce an iterator, whereas an iterator keeps track of iteration state and yields values one at a time."
-    },
-    {
-      "category": "os",
-      "question": "What information is stored in a PCB?",
-      "answer": "Process ID, process state, program counter, CPU registers, scheduling information, and memory management details."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a fully functional dependency?",
-      "answer": "A fully functional dependency exists when an attribute depends on the entire candidate key and not on any subset of it."
-    },
-    {
-      "category": "networking",
-      "question": "What is load balancing?",
-      "answer": "Load balancing distributes incoming network traffic across multiple servers to improve performance and availability."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 72",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "sql",
-      "question": "What are common uses of triggers?",
-      "answer": "Triggers are used for auditing, enforcing business rules, logging changes, and maintaining derived data."
+      "category": "java",
+      "question": "Java Interview Question 75",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "system_design",
-      "question": "What is a Kafka topic?",
-      "answer": "A Kafka topic is a logical channel where messages are stored and consumed."
+      "question": "What is the LRU cache policy?",
+      "answer": "Least Recently Used (LRU) removes the item that has not been accessed for the longest time."
     },
     {
       "category": "networking",
-      "question": "What is the purpose of a firewall?",
-      "answer": "A firewall protects networks and systems from unauthorized access and malicious traffic."
+      "question": "What is a Content Delivery Network (CDN)?",
+      "answer": "A CDN is a geographically distributed network of servers that delivers content closer to users to reduce latency."
+    },
+    {
+      "category": "dbms",
+      "question": "What is normalization?",
+      "answer": "Normalization is the process of organizing database tables to reduce redundancy and improve data integrity."
+    },
+    {
+      "category": "os",
+      "question": "What are the primary functions of an Operating System?",
+      "answer": "Process management, memory management, file management, device management, security, and resource allocation."
+    },
+    {
+      "category": "hr",
+      "question": "What makes you different from other candidates?",
+      "answer": "Highlight a unique combination of skills, experiences, and accomplishments relevant to the role."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a circular linked list?",
+      "answer": "A circular linked list is a linked list where the last node points back to the first node."
+    },
+    {
+      "category": "python",
+      "question": "Why does Python have a GIL?",
+      "answer": "The GIL simplifies memory management and makes reference counting thread-safe."
     }
   ]
 }
