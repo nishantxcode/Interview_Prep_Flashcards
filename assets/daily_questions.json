@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "questions": [
     {
       "category": "dsa",
-      "question": "What is level order traversal?",
-      "answer": "Level order traversal visits nodes level by level from top to bottom using a queue."
+      "question": "What is a data structure?",
+      "answer": "A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently."
     },
     {
-      "category": "os",
-      "question": "What is thrashing?",
-      "answer": "Thrashing occurs when the system spends more time handling page faults than executing actual processes."
+      "category": "sql",
+      "question": "What is the NOT EXISTS operator?",
+      "answer": "NOT EXISTS returns true when a subquery returns no rows."
     },
     {
-      "category": "system_design",
-      "question": "What is service discovery?",
-      "answer": "Service discovery is the process of automatically locating services within a distributed system."
+      "category": "java",
+      "question": "What is the JVM?",
+      "answer": "The Java Virtual Machine (JVM) executes Java bytecode and provides platform independence."
+    },
+    {
+      "category": "python",
+      "question": "What is an iterable in Python?",
+      "answer": "An iterable is any object that can return an iterator, such as lists, tuples, and strings."
+    },
+    {
+      "category": "oop",
+      "question": "What is the 'is-a' relationship?",
+      "answer": "The 'is-a' relationship represents inheritance where a subclass is a specialized version of a superclass."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 66",
+      "question": "HR Interview Question 48",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "sql",
-      "question": "What does COUNT() do?",
-      "answer": "COUNT() returns the number of rows matching a specified condition."
+      "category": "os",
+      "question": "What is RAID?",
+      "answer": "RAID (Redundant Array of Independent Disks) combines multiple disks to improve performance, reliability, or both."
     },
     {
-      "category": "dbms",
-      "question": "What is a clustered index?",
-      "answer": "A clustered index determines the physical order of data rows in a table."
-    },
-    {
-      "category": "oop",
-      "question": "What is inheritance?",
-      "answer": "Inheritance is a mechanism that allows one class to acquire the properties and methods of another class."
-    },
-    {
-      "category": "sql",
-      "question": "What is the CREATE statement?",
-      "answer": "CREATE is used to create database objects such as tables, views, indexes, and databases."
-    },
-    {
-      "category": "oop",
-      "question": "What is the Builder pattern?",
-      "answer": "The Builder pattern separates object construction from its representation, allowing complex objects to be created step by step."
-    },
-    {
-      "category": "python",
-      "question": "What is the purpose of the try block?",
-      "answer": "The try block contains code that may raise an exception."
-    },
-    {
-      "category": "networking",
-      "question": "What is OSPF?",
-      "answer": "Open Shortest Path First (OSPF) is a link-state routing protocol that calculates shortest paths using Dijkstra's algorithm."
+      "category": "system_design",
+      "question": "What are common load balancing algorithms?",
+      "answer": "Round Robin, Least Connections, Weighted Round Robin, and IP Hash."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 78",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 75",
+      "question": "Java Interview Question 80",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "system_design",
-      "question": "What is the LRU cache policy?",
-      "answer": "Least Recently Used (LRU) removes the item that has not been accessed for the longest time."
+      "question": "What is a distributed cache?",
+      "answer": "A distributed cache stores cached data across multiple servers to improve scalability and availability."
+    },
+    {
+      "category": "sql",
+      "question": "What is the IN operator?",
+      "answer": "IN checks whether a value matches any value in a specified list."
     },
     {
       "category": "networking",
-      "question": "What is a Content Delivery Network (CDN)?",
-      "answer": "A CDN is a geographically distributed network of servers that delivers content closer to users to reduce latency."
-    },
-    {
-      "category": "dbms",
-      "question": "What is normalization?",
-      "answer": "Normalization is the process of organizing database tables to reduce redundancy and improve data integrity."
-    },
-    {
-      "category": "os",
-      "question": "What are the primary functions of an Operating System?",
-      "answer": "Process management, memory management, file management, device management, security, and resource allocation."
+      "question": "What is the Application Layer?",
+      "answer": "The Application Layer provides network services directly to end-user applications."
     },
     {
       "category": "hr",
-      "question": "What makes you different from other candidates?",
-      "answer": "Highlight a unique combination of skills, experiences, and accomplishments relevant to the role."
+      "question": "How do you handle criticism?",
+      "answer": "View feedback as an opportunity to improve and take actionable steps based on it."
     },
     {
-      "category": "dsa",
-      "question": "What is a circular linked list?",
-      "answer": "A circular linked list is a linked list where the last node points back to the first node."
+      "category": "os",
+      "question": "What is deadlock prevention?",
+      "answer": "Deadlock prevention ensures that at least one of the necessary conditions for deadlock never occurs."
     },
     {
       "category": "python",
-      "question": "Why does Python have a GIL?",
-      "answer": "The GIL simplifies memory management and makes reference counting thread-safe."
+      "question": "What is a package in Python?",
+      "answer": "A package is a collection of related Python modules organized in directories."
+    },
+    {
+      "category": "dbms",
+      "question": "What is metadata?",
+      "answer": "Metadata is data that describes the structure, properties, and characteristics of other data."
+    },
+    {
+      "category": "networking",
+      "question": "What is the Internet?",
+      "answer": "The Internet is a global network of interconnected computer networks that communicate using the TCP/IP protocol suite."
+    },
+    {
+      "category": "dbms",
+      "question": "What is entity integrity?",
+      "answer": "Entity integrity ensures that primary key values are unique and never NULL."
+    },
+    {
+      "category": "oop",
+      "question": "How would you model a Library Management System using OOP?",
+      "answer": "By identifying entities such as Book, Member, Librarian, and Loan, defining their responsibilities, and modeling relationships among them."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a doubly linked list?",
+      "answer": "A doubly linked list is a linked list where each node contains references to both the previous and next nodes."
     }
   ]
 }
