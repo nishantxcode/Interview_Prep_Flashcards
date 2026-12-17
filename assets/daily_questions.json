@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "questions": [
     {
-      "category": "java",
-      "question": "Java Interview Question 83",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a data structure?",
-      "answer": "A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently."
-    },
-    {
-      "category": "system_design",
-      "question": "Why are load balancers used?",
-      "answer": "Load balancers prevent server overload, improve fault tolerance, and increase system availability."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a Sparse Table?",
-      "answer": "A Sparse Table is a data structure used for answering static range queries efficiently, especially range minimum queries."
-    },
-    {
       "category": "oop",
-      "question": "What is data hiding?",
-      "answer": "Data hiding is the practice of restricting direct access to object data through access modifiers."
-    },
-    {
-      "category": "python",
-      "question": "What is a decorator in Python?",
-      "answer": "A decorator is a function that modifies or extends the behavior of another function or method."
-    },
-    {
-      "category": "os",
-      "question": "What is a kernel-level thread?",
-      "answer": "A kernel-level thread is managed directly by the operating system kernel."
-    },
-    {
-      "category": "sql",
-      "question": "What is a transaction in SQL?",
-      "answer": "A transaction is a sequence of operations executed as a single logical unit of work."
-    },
-    {
-      "category": "oop",
-      "question": "What are the advantages of immutable objects?",
-      "answer": "Immutable objects are thread-safe, easier to reason about, and less prone to bugs."
+      "question": "What is composition?",
+      "answer": "Composition is a strong 'has-a' relationship where contained objects cannot exist independently of the container."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 48",
+      "question": "HR Interview Question 90",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "python",
-      "question": "What is PEP 8?",
-      "answer": "PEP 8 is the official Python style guide that defines coding conventions for readability and consistency."
-    },
-    {
-      "category": "os",
-      "question": "What is a condition variable?",
-      "answer": "A condition variable allows threads to wait until a particular condition becomes true."
-    },
-    {
-      "category": "networking",
-      "question": "What is congestion in a network?",
-      "answer": "Network congestion occurs when the demand for network resources exceeds the available capacity."
     },
     {
       "category": "system_design",
-      "question": "What is strong consistency?",
-      "answer": "Strong consistency ensures every read returns the most recent write."
-    },
-    {
-      "category": "networking",
-      "question": "What is flow control in TCP?",
-      "answer": "Flow control prevents a sender from overwhelming a receiver by regulating data transmission rates."
+      "question": "What is Apache Kafka?",
+      "answer": "Apache Kafka is a distributed event-streaming platform designed for high-throughput and fault-tolerant messaging."
     },
     {
       "category": "dbms",
-      "question": "What is a fully functional dependency?",
-      "answer": "A fully functional dependency exists when an attribute depends on the entire candidate key and not on any subset of it."
+      "question": "What is partial participation?",
+      "answer": "Partial participation means some entities may exist without participating in the relationship."
     },
     {
-      "category": "dbms",
-      "question": "Why are B+ Trees preferred over B-Trees in databases?",
-      "answer": "B+ Trees provide faster range queries, better disk access patterns, and higher fan-out than B-Trees."
+      "category": "python",
+      "question": "What are *args in Python?",
+      "answer": "*args allows a function to accept a variable number of positional arguments."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a balanced binary tree?",
+      "answer": "A balanced binary tree is a tree in which the height difference between left and right subtrees is bounded."
     },
     {
       "category": "sql",
-      "question": "What does AVG() do?",
-      "answer": "AVG() calculates the average value of a numeric column."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 64",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+      "question": "What is the difference between UNION and UNION ALL?",
+      "answer": "UNION removes duplicate rows, while UNION ALL retains them."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 44",
+      "question": "HR Interview Question 70",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 34",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "os",
+      "question": "What is segmentation?",
+      "answer": "Segmentation is a memory management technique that divides memory into variable-sized logical segments."
+    },
+    {
+      "category": "sql",
+      "question": "What does MIN() do?",
+      "answer": "MIN() returns the smallest value in a column."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 61",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "os",
+      "question": "What is deadlock avoidance?",
+      "answer": "Deadlock avoidance dynamically allocates resources in a way that prevents the system from entering an unsafe state."
+    },
+    {
+      "category": "oop",
+      "question": "What is an abstract method?",
+      "answer": "An abstract method is a method declared without an implementation and must be implemented by subclasses."
+    },
+    {
+      "category": "python",
+      "question": "What is @property in Python?",
+      "answer": "The @property decorator allows methods to be accessed like attributes while maintaining encapsulation."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a domain?",
+      "answer": "A domain is the set of permissible values that an attribute can hold."
+    },
+    {
+      "category": "networking",
+      "question": "What is static routing?",
+      "answer": "Static routing uses manually configured routes that do not change automatically."
+    },
+    {
+      "category": "networking",
+      "question": "What is the default port number for HTTPS?",
+      "answer": "The default port number for HTTPS is 443."
+    },
+    {
+      "category": "system_design",
+      "question": "What is event-driven architecture?",
+      "answer": "Event-driven architecture is a design pattern where components communicate through events."
+    },
+    {
+      "category": "dsa",
+      "question": "What is the difference between memoization and tabulation?",
+      "answer": "Memoization is a top-down approach using recursion and caching, while tabulation is a bottom-up approach using iterative computation."
     }
   ]
 }
