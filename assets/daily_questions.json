@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "questions": [
     {
-      "category": "oop",
-      "question": "What is composition?",
-      "answer": "Composition is a strong 'has-a' relationship where contained objects cannot exist independently of the container."
+      "category": "python",
+      "question": "What is a module in Python?",
+      "answer": "A module is a file containing Python code, such as functions, classes, and variables."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 90",
+      "question": "HR Interview Question 77",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "system_design",
-      "question": "What is Apache Kafka?",
-      "answer": "Apache Kafka is a distributed event-streaming platform designed for high-throughput and fault-tolerant messaging."
-    },
-    {
-      "category": "dbms",
-      "question": "What is partial participation?",
-      "answer": "Partial participation means some entities may exist without participating in the relationship."
-    },
-    {
-      "category": "python",
-      "question": "What are *args in Python?",
-      "answer": "*args allows a function to accept a variable number of positional arguments."
-    },
-    {
       "category": "dsa",
-      "question": "What is a balanced binary tree?",
-      "answer": "A balanced binary tree is a tree in which the height difference between left and right subtrees is bounded."
+      "question": "What is memoization?",
+      "answer": "Memoization is a top-down dynamic programming technique that stores results of previously solved subproblems."
     },
     {
       "category": "sql",
-      "question": "What is the difference between UNION and UNION ALL?",
-      "answer": "UNION removes duplicate rows, while UNION ALL retains them."
+      "question": "What is the NOT EXISTS operator?",
+      "answer": "NOT EXISTS returns true when a subquery returns no rows."
+    },
+    {
+      "category": "networking",
+      "question": "What is packet switching?",
+      "answer": "Packet switching divides data into packets that are transmitted independently through a network."
+    },
+    {
+      "category": "os",
+      "question": "What is Round Robin Scheduling?",
+      "answer": "Round Robin is a preemptive scheduling algorithm where each process receives a fixed time quantum."
+    },
+    {
+      "category": "dbms",
+      "question": "What is the First Normal Form (1NF)?",
+      "answer": "A relation is in 1NF if all attributes contain atomic values and there are no repeating groups."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 53",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a schema?",
+      "answer": "A schema is the logical structure of a database that defines tables, relationships, constraints, and other objects."
+    },
+    {
+      "category": "java",
+      "question": "What is the default constructor?",
+      "answer": "A default constructor is automatically provided by the compiler when no constructor is explicitly defined."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 70",
+      "question": "HR Interview Question 68",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "java",
-      "question": "Java Interview Question 34",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "os",
-      "question": "What is segmentation?",
-      "answer": "Segmentation is a memory management technique that divides memory into variable-sized logical segments."
-    },
-    {
-      "category": "sql",
-      "question": "What does MIN() do?",
-      "answer": "MIN() returns the smallest value in a column."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 61",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "os",
-      "question": "What is deadlock avoidance?",
-      "answer": "Deadlock avoidance dynamically allocates resources in a way that prevents the system from entering an unsafe state."
-    },
-    {
-      "category": "oop",
-      "question": "What is an abstract method?",
-      "answer": "An abstract method is a method declared without an implementation and must be implemented by subclasses."
-    },
-    {
-      "category": "python",
-      "question": "What is @property in Python?",
-      "answer": "The @property decorator allows methods to be accessed like attributes while maintaining encapsulation."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a domain?",
-      "answer": "A domain is the set of permissible values that an attribute can hold."
-    },
-    {
       "category": "networking",
-      "question": "What is static routing?",
-      "answer": "Static routing uses manually configured routes that do not change automatically."
-    },
-    {
-      "category": "networking",
-      "question": "What is the default port number for HTTPS?",
-      "answer": "The default port number for HTTPS is 443."
+      "question": "What is NAT?",
+      "answer": "Network Address Translation (NAT) translates private IP addresses into public IP addresses and vice versa."
     },
     {
       "category": "system_design",
-      "question": "What is event-driven architecture?",
-      "answer": "Event-driven architecture is a design pattern where components communicate through events."
+      "question": "What is latency?",
+      "answer": "Latency is the time taken for a request to travel from a client to a server and back."
+    },
+    {
+      "category": "oop",
+      "question": "What is an immutable object?",
+      "answer": "An immutable object is an object whose state cannot be modified after creation."
+    },
+    {
+      "category": "python",
+      "question": "When should multiprocessing be preferred over multithreading?",
+      "answer": "Multiprocessing is preferred for CPU-bound tasks because it bypasses the GIL."
+    },
+    {
+      "category": "sql",
+      "question": "What is DQL in SQL?",
+      "answer": "Data Query Language (DQL) is used to retrieve data from a database."
+    },
+    {
+      "category": "os",
+      "question": "What is multitasking?",
+      "answer": "Multitasking is the ability of an operating system to execute multiple tasks seemingly simultaneously."
+    },
+    {
+      "category": "oop",
+      "question": "What is coupling in software design?",
+      "answer": "Coupling measures the degree of dependency between different modules or classes."
+    },
+    {
+      "category": "system_design",
+      "question": "What is partitioning in Kafka?",
+      "answer": "Partitioning divides a topic into multiple segments to enable parallel processing and scalability."
     },
     {
       "category": "dsa",
-      "question": "What is the difference between memoization and tabulation?",
-      "answer": "Memoization is a top-down approach using recursion and caching, while tabulation is a bottom-up approach using iterative computation."
+      "question": "What is tree traversal?",
+      "answer": "Tree traversal is the process of visiting all nodes of a tree in a specific order such as preorder, inorder, postorder, or level order."
     }
   ]
 }
