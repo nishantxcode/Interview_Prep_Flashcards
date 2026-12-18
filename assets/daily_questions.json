@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "questions": [
     {
-      "category": "python",
-      "question": "What is a module in Python?",
-      "answer": "A module is a file containing Python code, such as functions, classes, and variables."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 77",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is memoization?",
-      "answer": "Memoization is a top-down dynamic programming technique that stores results of previously solved subproblems."
-    },
-    {
-      "category": "sql",
-      "question": "What is the NOT EXISTS operator?",
-      "answer": "NOT EXISTS returns true when a subquery returns no rows."
-    },
-    {
-      "category": "networking",
-      "question": "What is packet switching?",
-      "answer": "Packet switching divides data into packets that are transmitted independently through a network."
-    },
-    {
-      "category": "os",
-      "question": "What is Round Robin Scheduling?",
-      "answer": "Round Robin is a preemptive scheduling algorithm where each process receives a fixed time quantum."
-    },
-    {
-      "category": "dbms",
-      "question": "What is the First Normal Form (1NF)?",
-      "answer": "A relation is in 1NF if all attributes contain atomic values and there are no repeating groups."
-    },
-    {
       "category": "java",
-      "question": "Java Interview Question 53",
+      "question": "Java Interview Question 90",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
-      "category": "dbms",
-      "question": "What is a schema?",
-      "answer": "A schema is the logical structure of a database that defines tables, relationships, constraints, and other objects."
+      "category": "dsa",
+      "question": "What is linear probing?",
+      "answer": "Linear probing is an open addressing technique that checks the next available slot sequentially when a collision occurs."
     },
     {
-      "category": "java",
-      "question": "What is the default constructor?",
-      "answer": "A default constructor is automatically provided by the compiler when no constructor is explicitly defined."
+      "category": "dbms",
+      "question": "What are the common types of relationships in DBMS?",
+      "answer": "One-to-One, One-to-Many, Many-to-One, and Many-to-Many."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a circular queue?",
+      "answer": "A circular queue is a queue in which the last position is connected back to the first position to efficiently utilize memory."
+    },
+    {
+      "category": "python",
+      "question": "What are *args in Python?",
+      "answer": "*args allows a function to accept a variable number of positional arguments."
+    },
+    {
+      "category": "python",
+      "question": "What is reference counting?",
+      "answer": "Reference counting tracks how many references point to an object and frees memory when the count reaches zero."
+    },
+    {
+      "category": "networking",
+      "question": "What is Quality of Service (QoS)?",
+      "answer": "Quality of Service (QoS) is a set of techniques used to prioritize network traffic and ensure performance requirements."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a reverse proxy?",
+      "answer": "A reverse proxy sits between clients and backend servers, forwarding requests and responses."
+    },
+    {
+      "category": "sql",
+      "question": "What is ROW_NUMBER()?",
+      "answer": "ROW_NUMBER() assigns a unique sequential number to each row within a result set."
+    },
+    {
+      "category": "system_design",
+      "question": "What is throughput?",
+      "answer": "Throughput is the amount of work or number of requests processed by a system in a given time period."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 68",
+      "question": "HR Interview Question 93",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "networking",
-      "question": "What is NAT?",
-      "answer": "Network Address Translation (NAT) translates private IP addresses into public IP addresses and vice versa."
+      "question": "What is HTTP?",
+      "answer": "Hypertext Transfer Protocol (HTTP) is an application-layer protocol used for web communication."
     },
     {
-      "category": "system_design",
-      "question": "What is latency?",
-      "answer": "Latency is the time taken for a request to travel from a client to a server and back."
+      "category": "dbms",
+      "question": "What are the advantages of normalization?",
+      "answer": "Reduced redundancy, improved consistency, easier maintenance, and fewer update anomalies."
+    },
+    {
+      "category": "hr",
+      "question": "What are your greatest strengths?",
+      "answer": "Mention strengths relevant to the role and support them with specific examples."
     },
     {
       "category": "oop",
-      "question": "What is an immutable object?",
-      "answer": "An immutable object is an object whose state cannot be modified after creation."
-    },
-    {
-      "category": "python",
-      "question": "When should multiprocessing be preferred over multithreading?",
-      "answer": "Multiprocessing is preferred for CPU-bound tasks because it bypasses the GIL."
-    },
-    {
-      "category": "sql",
-      "question": "What is DQL in SQL?",
-      "answer": "Data Query Language (DQL) is used to retrieve data from a database."
+      "question": "What are access modifiers in OOP?",
+      "answer": "Access modifiers control the visibility and accessibility of classes, methods, and variables."
     },
     {
       "category": "os",
-      "question": "What is multitasking?",
-      "answer": "Multitasking is the ability of an operating system to execute multiple tasks seemingly simultaneously."
+      "question": "What is Shortest Job First (SJF) scheduling?",
+      "answer": "SJF selects the process with the smallest CPU burst time for execution."
     },
     {
       "category": "oop",
-      "question": "What is coupling in software design?",
-      "answer": "Coupling measures the degree of dependency between different modules or classes."
+      "question": "What are SOLID principles?",
+      "answer": "SOLID is a set of five object-oriented design principles that improve maintainability, scalability, and flexibility."
     },
     {
-      "category": "system_design",
-      "question": "What is partitioning in Kafka?",
-      "answer": "Partitioning divides a topic into multiple segments to enable parallel processing and scalability."
+      "category": "java",
+      "question": "What is polymorphism?",
+      "answer": "Polymorphism allows objects to be treated as instances of their parent type while exhibiting different behaviors."
     },
     {
-      "category": "dsa",
-      "question": "What is tree traversal?",
-      "answer": "Tree traversal is the process of visiting all nodes of a tree in a specific order such as preorder, inorder, postorder, or level order."
+      "category": "sql",
+      "question": "What are common DML commands?",
+      "answer": "INSERT, UPDATE, DELETE, and MERGE."
+    },
+    {
+      "category": "os",
+      "question": "What happens if the time quantum is too large?",
+      "answer": "Round Robin behaves similarly to FCFS scheduling."
     }
   ]
 }
