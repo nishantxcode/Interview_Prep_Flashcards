@@ -1,65 +1,40 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "questions": [
     {
-      "category": "java",
-      "question": "Java Interview Question 90",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is linear probing?",
-      "answer": "Linear probing is an open addressing technique that checks the next available slot sequentially when a collision occurs."
-    },
-    {
-      "category": "dbms",
-      "question": "What are the common types of relationships in DBMS?",
-      "answer": "One-to-One, One-to-Many, Many-to-One, and Many-to-Many."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a circular queue?",
-      "answer": "A circular queue is a queue in which the last position is connected back to the first position to efficiently utilize memory."
-    },
-    {
-      "category": "python",
-      "question": "What are *args in Python?",
-      "answer": "*args allows a function to accept a variable number of positional arguments."
-    },
-    {
-      "category": "python",
-      "question": "What is reference counting?",
-      "answer": "Reference counting tracks how many references point to an object and frees memory when the count reaches zero."
-    },
-    {
-      "category": "networking",
-      "question": "What is Quality of Service (QoS)?",
-      "answer": "Quality of Service (QoS) is a set of techniques used to prioritize network traffic and ensure performance requirements."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a reverse proxy?",
-      "answer": "A reverse proxy sits between clients and backend servers, forwarding requests and responses."
-    },
-    {
-      "category": "sql",
-      "question": "What is ROW_NUMBER()?",
-      "answer": "ROW_NUMBER() assigns a unique sequential number to each row within a result set."
-    },
-    {
-      "category": "system_design",
-      "question": "What is throughput?",
-      "answer": "Throughput is the amount of work or number of requests processed by a system in a given time period."
-    },
-    {
       "category": "hr",
-      "question": "HR Interview Question 93",
+      "question": "HR Interview Question 92",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
+      "category": "python",
+      "question": "What is an iterable in Python?",
+      "answer": "An iterable is any object that can return an iterator, such as lists, tuples, and strings."
+    },
+    {
       "category": "networking",
-      "question": "What is HTTP?",
-      "answer": "Hypertext Transfer Protocol (HTTP) is an application-layer protocol used for web communication."
+      "question": "What is a WAN?",
+      "answer": "A Wide Area Network (WAN) connects devices across large geographical distances."
+    },
+    {
+      "category": "dsa",
+      "question": "What are the most important factors when choosing a data structure?",
+      "answer": "The choice depends on required operations, time complexity, space complexity, scalability, and implementation constraints."
+    },
+    {
+      "category": "dsa",
+      "question": "What are the two key properties required for dynamic programming?",
+      "answer": "Optimal substructure and overlapping subproblems."
+    },
+    {
+      "category": "networking",
+      "question": "What is UDP?",
+      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
+    },
+    {
+      "category": "java",
+      "question": "What is the this keyword?",
+      "answer": "The this keyword refers to the current object instance."
     },
     {
       "category": "dbms",
@@ -67,39 +42,64 @@
       "answer": "Reduced redundancy, improved consistency, easier maintenance, and fewer update anomalies."
     },
     {
-      "category": "hr",
-      "question": "What are your greatest strengths?",
-      "answer": "Mention strengths relevant to the role and support them with specific examples."
-    },
-    {
-      "category": "oop",
-      "question": "What are access modifiers in OOP?",
-      "answer": "Access modifiers control the visibility and accessibility of classes, methods, and variables."
-    },
-    {
-      "category": "os",
-      "question": "What is Shortest Job First (SJF) scheduling?",
-      "answer": "SJF selects the process with the smallest CPU burst time for execution."
-    },
-    {
-      "category": "oop",
-      "question": "What are SOLID principles?",
-      "answer": "SOLID is a set of five object-oriented design principles that improve maintainability, scalability, and flexibility."
-    },
-    {
       "category": "java",
-      "question": "What is polymorphism?",
-      "answer": "Polymorphism allows objects to be treated as instances of their parent type while exhibiting different behaviors."
+      "question": "Java Interview Question 66",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "system_design",
+      "question": "What is Partition Tolerance in CAP?",
+      "answer": "Partition Tolerance means the system continues operating despite communication failures between nodes."
+    },
+    {
+      "category": "system_design",
+      "question": "What is the Leaky Bucket algorithm?",
+      "answer": "The Leaky Bucket algorithm processes requests at a fixed rate, smoothing traffic bursts."
     },
     {
       "category": "sql",
-      "question": "What are common DML commands?",
-      "answer": "INSERT, UPDATE, DELETE, and MERGE."
+      "question": "What is the difference between UNION and UNION ALL?",
+      "answer": "UNION removes duplicate rows, while UNION ALL retains them."
     },
     {
       "category": "os",
-      "question": "What happens if the time quantum is too large?",
-      "answer": "Round Robin behaves similarly to FCFS scheduling."
+      "question": "What is a thread?",
+      "answer": "A thread is the smallest unit of CPU execution within a process."
+    },
+    {
+      "category": "oop",
+      "question": "What are the two types of polymorphism?",
+      "answer": "Compile-time polymorphism and runtime polymorphism."
+    },
+    {
+      "category": "os",
+      "question": "What is a file system?",
+      "answer": "A file system is the method and data structure used by an operating system to organize and manage files on storage devices."
+    },
+    {
+      "category": "oop",
+      "question": "What is inheritance?",
+      "answer": "Inheritance is a mechanism that allows one class to acquire the properties and methods of another class."
+    },
+    {
+      "category": "python",
+      "question": "What is the difference between a list and a set?",
+      "answer": "Lists allow duplicates and maintain order, whereas sets store unique elements and are unordered."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a fully functional dependency?",
+      "answer": "A fully functional dependency exists when an attribute depends on the entire candidate key and not on any subset of it."
+    },
+    {
+      "category": "sql",
+      "question": "What are the main categories of SQL commands?",
+      "answer": "DDL, DML, DQL, DCL, and TCL."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 43",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     }
   ]
 }
