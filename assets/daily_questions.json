@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "questions": [
     {
       "category": "hr",
-      "question": "HR Interview Question 92",
+      "question": "HR Interview Question 93",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
+      "category": "sql",
+      "question": "What is a Common Table Expression (CTE)?",
+      "answer": "A CTE is a temporary named result set defined within a query using the WITH clause."
+    },
+    {
       "category": "python",
-      "question": "What is an iterable in Python?",
-      "answer": "An iterable is any object that can return an iterator, such as lists, tuples, and strings."
+      "question": "What is PEP 8?",
+      "answer": "PEP 8 is the official Python style guide that defines coding conventions for readability and consistency."
+    },
+    {
+      "category": "python",
+      "question": "Which Python data types are immutable?",
+      "answer": "int, float, bool, str, tuple, frozenset, and bytes are immutable."
     },
     {
       "category": "networking",
-      "question": "What is a WAN?",
-      "answer": "A Wide Area Network (WAN) connects devices across large geographical distances."
-    },
-    {
-      "category": "dsa",
-      "question": "What are the most important factors when choosing a data structure?",
-      "answer": "The choice depends on required operations, time complexity, space complexity, scalability, and implementation constraints."
-    },
-    {
-      "category": "dsa",
-      "question": "What are the two key properties required for dynamic programming?",
-      "answer": "Optimal substructure and overlapping subproblems."
+      "question": "What is the Physical Layer of the OSI model?",
+      "answer": "The Physical Layer is responsible for transmitting raw bits over a communication medium."
     },
     {
       "category": "networking",
-      "question": "What is UDP?",
-      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
+      "question": "What is load balancing?",
+      "answer": "Load balancing distributes incoming network traffic across multiple servers to improve performance and availability."
     },
     {
       "category": "java",
-      "question": "What is the this keyword?",
-      "answer": "The this keyword refers to the current object instance."
-    },
-    {
-      "category": "dbms",
-      "question": "What are the advantages of normalization?",
-      "answer": "Reduced redundancy, improved consistency, easier maintenance, and fewer update anomalies."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 66",
+      "question": "Java Interview Question 40",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "system_design",
-      "question": "What is Partition Tolerance in CAP?",
-      "answer": "Partition Tolerance means the system continues operating despite communication failures between nodes."
+      "question": "What is an event in event-driven architecture?",
+      "answer": "An event is a record of a significant change in system state."
     },
     {
-      "category": "system_design",
-      "question": "What is the Leaky Bucket algorithm?",
-      "answer": "The Leaky Bucket algorithm processes requests at a fixed rate, smoothing traffic bursts."
+      "category": "dsa",
+      "question": "What is a binary tree?",
+      "answer": "A binary tree is a tree data structure in which each node has at most two children."
     },
     {
-      "category": "sql",
-      "question": "What is the difference between UNION and UNION ALL?",
-      "answer": "UNION removes duplicate rows, while UNION ALL retains them."
-    },
-    {
-      "category": "os",
-      "question": "What is a thread?",
-      "answer": "A thread is the smallest unit of CPU execution within a process."
-    },
-    {
-      "category": "oop",
-      "question": "What are the two types of polymorphism?",
-      "answer": "Compile-time polymorphism and runtime polymorphism."
-    },
-    {
-      "category": "os",
-      "question": "What is a file system?",
-      "answer": "A file system is the method and data structure used by an operating system to organize and manage files on storage devices."
-    },
-    {
-      "category": "oop",
-      "question": "What is inheritance?",
-      "answer": "Inheritance is a mechanism that allows one class to acquire the properties and methods of another class."
-    },
-    {
-      "category": "python",
-      "question": "What is the difference between a list and a set?",
-      "answer": "Lists allow duplicates and maintain order, whereas sets store unique elements and are unordered."
+      "category": "dsa",
+      "question": "What is union by rank?",
+      "answer": "Union by rank attaches the shorter tree under the taller tree to keep the structure balanced."
     },
     {
       "category": "dbms",
-      "question": "What is a fully functional dependency?",
-      "answer": "A fully functional dependency exists when an attribute depends on the entire candidate key and not on any subset of it."
+      "question": "What is a shared lock?",
+      "answer": "A shared lock allows multiple transactions to read a data item simultaneously."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a database?",
+      "answer": "An organized collection of related data that can be efficiently accessed, managed, and updated."
+    },
+    {
+      "category": "system_design",
+      "question": "Why are message queues used?",
+      "answer": "Message queues improve decoupling, reliability, scalability, and fault tolerance."
     },
     {
       "category": "sql",
-      "question": "What are the main categories of SQL commands?",
-      "answer": "DDL, DML, DQL, DCL, and TCL."
+      "question": "What are common DDL commands?",
+      "answer": "CREATE, ALTER, DROP, TRUNCATE, and RENAME."
+    },
+    {
+      "category": "oop",
+      "question": "What is Object-Oriented Programming (OOP)?",
+      "answer": "Object-Oriented Programming is a programming paradigm that organizes software around objects containing data and behavior."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 42",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 43",
+      "question": "HR Interview Question 81",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "os",
+      "question": "What is fragmentation?",
+      "answer": "Fragmentation is the inefficient use of memory caused by allocation and deallocation patterns."
+    },
+    {
+      "category": "os",
+      "question": "What is a mutex?",
+      "answer": "A mutex is a synchronization mechanism that allows only one thread to access a critical section at a time."
+    },
+    {
+      "category": "oop",
+      "question": "What is an immutable object?",
+      "answer": "An immutable object is an object whose state cannot be modified after creation."
     }
   ]
 }
