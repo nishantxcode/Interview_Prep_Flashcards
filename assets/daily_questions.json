@@ -1,50 +1,25 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "questions": [
     {
+      "category": "python",
+      "question": "When should multiprocessing be preferred over multithreading?",
+      "answer": "Multiprocessing is preferred for CPU-bound tasks because it bypasses the GIL."
+    },
+    {
       "category": "sql",
-      "question": "What is SQL injection?",
-      "answer": "SQL injection is a security vulnerability where malicious SQL code is inserted into application inputs and executed by the database."
+      "question": "What are the disadvantages of indexes?",
+      "answer": "Indexes consume storage space and can slow down INSERT, UPDATE, and DELETE operations."
+    },
+    {
+      "category": "networking",
+      "question": "What is OSPF?",
+      "answer": "Open Shortest Path First (OSPF) is a link-state routing protocol that calculates shortest paths using Dijkstra's algorithm."
     },
     {
       "category": "dsa",
-      "question": "What is hashing?",
-      "answer": "Hashing is the process of mapping data to fixed-size values using a hash function for efficient storage and retrieval."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 96",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "networking",
-      "question": "What is the congestion window (cwnd)?",
-      "answer": "The congestion window is a TCP parameter that limits the amount of unacknowledged data a sender can transmit."
-    },
-    {
-      "category": "python",
-      "question": "What are Python's built-in data types?",
-      "answer": "Common built-in data types include int, float, str, bool, list, tuple, set, dict, and NoneType."
-    },
-    {
-      "category": "dbms",
-      "question": "What is the First Normal Form (1NF)?",
-      "answer": "A relation is in 1NF if all attributes contain atomic values and there are no repeating groups."
-    },
-    {
-      "category": "oop",
-      "question": "What is the 'is-a' relationship?",
-      "answer": "The 'is-a' relationship represents inheritance where a subclass is a specialized version of a superclass."
-    },
-    {
-      "category": "networking",
-      "question": "What is UDP?",
-      "answer": "User Datagram Protocol (UDP) is a connectionless transport protocol that provides fast but unreliable communication."
-    },
-    {
-      "category": "system_design",
-      "question": "What problem does the Circuit Breaker solve?",
-      "answer": "It prevents cascading failures and reduces load on unhealthy services."
+      "question": "What is topological sorting?",
+      "answer": "Topological sorting is a linear ordering of vertices in a Directed Acyclic Graph (DAG) such that for every directed edge u→v, u appears before v."
     },
     {
       "category": "oop",
@@ -52,54 +27,79 @@
       "answer": "Composition is a strong 'has-a' relationship where contained objects cannot exist independently of the container."
     },
     {
-      "category": "java",
-      "question": "Java Interview Question 87",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 77",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+      "category": "python",
+      "question": "What is polymorphism in Python?",
+      "answer": "Polymorphism allows objects of different classes to be treated through a common interface."
     },
     {
       "category": "system_design",
-      "question": "What is a CDN?",
-      "answer": "A Content Delivery Network (CDN) is a distributed network of servers that delivers content closer to users."
-    },
-    {
-      "category": "os",
-      "question": "What is waiting time?",
-      "answer": "Waiting time is the total time a process spends waiting in the ready queue."
-    },
-    {
-      "category": "dbms",
-      "question": "How can deadlocks be handled in DBMS?",
-      "answer": "Deadlocks can be prevented, avoided, detected, and resolved through rollback or resource preemption."
+      "question": "What is latency?",
+      "answer": "Latency is the time taken for a request to travel from a client to a server and back."
     },
     {
       "category": "dsa",
-      "question": "What is inorder traversal?",
-      "answer": "Inorder traversal recursively traverses the left subtree, visits the root node, and then traverses the right subtree."
+      "question": "What are the two key properties required for dynamic programming?",
+      "answer": "Optimal substructure and overlapping subproblems."
+    },
+    {
+      "category": "os",
+      "question": "What is a critical section?",
+      "answer": "A critical section is a part of a program where shared resources are accessed and must not be executed by multiple threads simultaneously."
+    },
+    {
+      "category": "sql",
+      "question": "What is the ORDER BY clause?",
+      "answer": "ORDER BY sorts query results in ascending or descending order."
+    },
+    {
+      "category": "system_design",
+      "question": "What is database replication?",
+      "answer": "Database replication is the process of maintaining copies of data across multiple database servers."
+    },
+    {
+      "category": "networking",
+      "question": "What is the Data Link Layer?",
+      "answer": "The Data Link Layer provides node-to-node communication and error detection."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 34",
+      "question": "HR Interview Question 55",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "os",
-      "question": "What is the main disadvantage of FCFS scheduling?",
-      "answer": "FCFS suffers from the convoy effect, where short processes wait behind long processes."
+      "question": "What is Round Robin Scheduling?",
+      "answer": "Round Robin is a preemptive scheduling algorithm where each process receives a fixed time quantum."
     },
     {
-      "category": "sql",
-      "question": "What is the LEAD() function?",
-      "answer": "LEAD() accesses data from a subsequent row without using a self-join."
+      "category": "hr",
+      "question": "HR Interview Question 82",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
-      "category": "python",
-      "question": "When should multiprocessing be preferred over multithreading?",
-      "answer": "Multiprocessing is preferred for CPU-bound tasks because it bypasses the GIL."
+      "category": "oop",
+      "question": "How would you model a Library Management System using OOP?",
+      "answer": "By identifying entities such as Book, Member, Librarian, and Loan, defining their responsibilities, and modeling relationships among them."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a clustered index?",
+      "answer": "A clustered index determines the physical order of data rows in a table."
+    },
+    {
+      "category": "dbms",
+      "question": "What is the SELECT operation in relational algebra?",
+      "answer": "SELECT retrieves rows from a relation that satisfy a specified condition."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 33",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 56",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
     }
   ]
 }
