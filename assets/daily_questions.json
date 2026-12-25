@@ -1,85 +1,30 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "questions": [
     {
-      "category": "hr",
-      "question": "HR Interview Question 23",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "os",
-      "question": "What is Priority Scheduling?",
-      "answer": "Priority Scheduling executes processes based on their assigned priority values."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a queue?",
-      "answer": "A queue is a linear data structure that follows the First In First Out (FIFO) principle."
-    },
-    {
-      "category": "python",
-      "question": "What is an iterable in Python?",
-      "answer": "An iterable is any object that can return an iterator, such as lists, tuples, and strings."
+      "category": "sql",
+      "question": "What is a window function in SQL?",
+      "answer": "A window function performs calculations across a set of rows related to the current row without collapsing the result set."
     },
     {
       "category": "networking",
-      "question": "What is the purpose of DHCP?",
-      "answer": "DHCP simplifies network administration by automatically configuring devices."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 54",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "sql",
-      "question": "What is a user-defined function (UDF)?",
-      "answer": "A user-defined function is a reusable routine that accepts parameters and returns a value."
-    },
-    {
-      "category": "networking",
-      "question": "What is flow control in TCP?",
-      "answer": "Flow control prevents a sender from overwhelming a receiver by regulating data transmission rates."
-    },
-    {
-      "category": "oop",
-      "question": "Why is inheritance useful?",
-      "answer": "Inheritance promotes code reuse and establishes hierarchical relationships between classes."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 40",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 68",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is preorder traversal?",
-      "answer": "Preorder traversal visits the root node first, then recursively traverses the left subtree and the right subtree."
-    },
-    {
-      "category": "dbms",
-      "question": "What is the PROJECT operation in relational algebra?",
-      "answer": "PROJECT retrieves specific columns from a relation."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a bottleneck in a system?",
-      "answer": "A bottleneck is a component that limits the overall performance or capacity of a system."
+      "question": "What is a DNS server?",
+      "answer": "A DNS server stores and provides domain name resolution information."
     },
     {
       "category": "os",
-      "question": "What is the Optimal page replacement algorithm?",
-      "answer": "Optimal page replacement replaces the page that will not be used for the longest time in the future."
+      "question": "What is a hard real-time system?",
+      "answer": "A hard real-time system must meet all deadlines, as missing a deadline can lead to system failure."
     },
     {
-      "category": "sql",
-      "question": "What is an execution plan?",
-      "answer": "An execution plan describes how the database engine executes a SQL query."
+      "category": "networking",
+      "question": "What is encryption?",
+      "answer": "Encryption is the process of converting readable data into an unreadable format to protect confidentiality."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a hash table?",
+      "answer": "A hash table is a data structure that stores key-value pairs and uses hashing for near constant-time access."
     },
     {
       "category": "python",
@@ -87,19 +32,74 @@
       "answer": "The finally block executes regardless of whether an exception occurs and is commonly used for cleanup operations."
     },
     {
-      "category": "oop",
-      "question": "What is tight coupling?",
-      "answer": "Tight coupling means components are highly dependent on each other, making changes more difficult."
+      "category": "os",
+      "question": "What is a time quantum?",
+      "answer": "A time quantum is the maximum CPU time allocated to a process before it is preempted."
     },
     {
-      "category": "system_design",
-      "question": "What is database sharding?",
-      "answer": "Sharding is the process of partitioning data across multiple database servers."
+      "category": "sql",
+      "question": "What is table partitioning?",
+      "answer": "Table partitioning divides a large table into smaller logical pieces while maintaining it as a single table."
     },
     {
       "category": "dbms",
-      "question": "What is the First Normal Form (1NF)?",
-      "answer": "A relation is in 1NF if all attributes contain atomic values and there are no repeating groups."
+      "question": "What is a super key?",
+      "answer": "A super key is a set of one or more attributes that can uniquely identify a tuple in a relation."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 42",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "java",
+      "question": "What is abstraction?",
+      "answer": "Abstraction hides implementation details and exposes only essential functionality."
+    },
+    {
+      "category": "system_design",
+      "question": "Why is caching used?",
+      "answer": "Caching reduces latency, decreases database load, and improves application performance."
+    },
+    {
+      "category": "python",
+      "question": "What are Python operators?",
+      "answer": "Operators are symbols used to perform operations on variables and values."
+    },
+    {
+      "category": "oop",
+      "question": "What is a destructor?",
+      "answer": "A destructor is a special method used to release resources when an object is destroyed."
+    },
+    {
+      "category": "dbms",
+      "question": "What is referential integrity?",
+      "answer": "Referential integrity ensures that foreign key values always reference valid rows in the parent table."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 98",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a Service Mesh?",
+      "answer": "A Service Mesh is an infrastructure layer that manages service-to-service communication in microservices environments."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 77",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "oop",
+      "question": "What is abstraction?",
+      "answer": "Abstraction is the process of hiding implementation details and exposing only essential functionality."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a perfect binary tree?",
+      "answer": "A perfect binary tree is a binary tree in which all internal nodes have two children and all leaf nodes are at the same level."
     }
   ]
 }
