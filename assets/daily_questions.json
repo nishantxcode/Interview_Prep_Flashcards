@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "questions": [
     {
-      "category": "sql",
-      "question": "What is a window function in SQL?",
-      "answer": "A window function performs calculations across a set of rows related to the current row without collapsing the result set."
+      "category": "python",
+      "question": "What is mutability in Python?",
+      "answer": "Mutability refers to whether an object's state can be modified after creation."
     },
     {
       "category": "networking",
-      "question": "What is a DNS server?",
-      "answer": "A DNS server stores and provides domain name resolution information."
+      "question": "What is the OSI model?",
+      "answer": "The OSI model is a seven-layer conceptual framework used to understand and standardize network communication."
     },
     {
-      "category": "os",
-      "question": "What is a hard real-time system?",
-      "answer": "A hard real-time system must meet all deadlines, as missing a deadline can lead to system failure."
-    },
-    {
-      "category": "networking",
-      "question": "What is encryption?",
-      "answer": "Encryption is the process of converting readable data into an unreadable format to protect confidentiality."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a hash table?",
-      "answer": "A hash table is a data structure that stores key-value pairs and uses hashing for near constant-time access."
-    },
-    {
-      "category": "python",
-      "question": "What is the purpose of the finally block?",
-      "answer": "The finally block executes regardless of whether an exception occurs and is commonly used for cleanup operations."
-    },
-    {
-      "category": "os",
-      "question": "What is a time quantum?",
-      "answer": "A time quantum is the maximum CPU time allocated to a process before it is preempted."
+      "category": "oop",
+      "question": "What is the Observer pattern?",
+      "answer": "The Observer pattern establishes a one-to-many dependency so that observers are notified when the subject changes state."
     },
     {
       "category": "sql",
-      "question": "What is table partitioning?",
-      "answer": "Table partitioning divides a large table into smaller logical pieces while maintaining it as a single table."
+      "question": "What is a SELF JOIN?",
+      "answer": "A SELF JOIN joins a table with itself using aliases."
     },
     {
-      "category": "dbms",
-      "question": "What is a super key?",
-      "answer": "A super key is a set of one or more attributes that can uniquely identify a tuple in a relation."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 42",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "java",
-      "question": "What is abstraction?",
-      "answer": "Abstraction hides implementation details and exposes only essential functionality."
+      "category": "networking",
+      "question": "What is Fast Recovery?",
+      "answer": "Fast Recovery is a TCP mechanism that reduces the congestion window after packet loss while avoiding a complete restart of Slow Start."
     },
     {
       "category": "system_design",
-      "question": "Why is caching used?",
-      "answer": "Caching reduces latency, decreases database load, and improves application performance."
-    },
-    {
-      "category": "python",
-      "question": "What are Python operators?",
-      "answer": "Operators are symbols used to perform operations on variables and values."
-    },
-    {
-      "category": "oop",
-      "question": "What is a destructor?",
-      "answer": "A destructor is a special method used to release resources when an object is destroyed."
-    },
-    {
-      "category": "dbms",
-      "question": "What is referential integrity?",
-      "answer": "Referential integrity ensures that foreign key values always reference valid rows in the parent table."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 98",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a Service Mesh?",
-      "answer": "A Service Mesh is an infrastructure layer that manages service-to-service communication in microservices environments."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 77",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "oop",
-      "question": "What is abstraction?",
-      "answer": "Abstraction is the process of hiding implementation details and exposing only essential functionality."
+      "question": "What is a distributed cache?",
+      "answer": "A distributed cache stores cached data across multiple servers to improve scalability and availability."
     },
     {
       "category": "dsa",
-      "question": "What is a perfect binary tree?",
-      "answer": "A perfect binary tree is a binary tree in which all internal nodes have two children and all leaf nodes are at the same level."
+      "question": "What is path compression in DSU?",
+      "answer": "Path compression optimizes the Find operation by making every node on the search path point directly to the root."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a monolithic architecture?",
+      "answer": "A monolithic architecture is a software design where all application components are built and deployed as a single unit."
+    },
+    {
+      "category": "os",
+      "question": "What is disk scheduling?",
+      "answer": "Disk scheduling is the process of determining the order in which disk I/O requests are serviced."
+    },
+    {
+      "category": "java",
+      "question": "What is the JVM?",
+      "answer": "The Java Virtual Machine (JVM) executes Java bytecode and provides platform independence."
+    },
+    {
+      "category": "os",
+      "question": "What is preemptive scheduling?",
+      "answer": "Preemptive scheduling allows the operating system to interrupt a running process and allocate the CPU to another process."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a transitive dependency?",
+      "answer": "A transitive dependency occurs when a non-key attribute depends on another non-key attribute."
+    },
+    {
+      "category": "python",
+      "question": "How do you open a file in Python?",
+      "answer": "A file is opened using the open() function."
+    },
+    {
+      "category": "oop",
+      "question": "What are SOLID principles?",
+      "answer": "SOLID is a set of five object-oriented design principles that improve maintainability, scalability, and flexibility."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 47",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "java",
+      "question": "What is JDK?",
+      "answer": "The Java Development Kit (JDK) is a software package that contains tools required for developing Java applications."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a schedule in DBMS?",
+      "answer": "A schedule is the sequence in which operations of multiple transactions are executed."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 92",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "dsa",
+      "question": "What is the difference between memoization and tabulation?",
+      "answer": "Memoization is a top-down approach using recursion and caching, while tabulation is a bottom-up approach using iterative computation."
+    },
+    {
+      "category": "sql",
+      "question": "What is the difference between INNER JOIN and OUTER JOIN?",
+      "answer": "INNER JOIN returns only matching rows, whereas OUTER JOIN includes non-matching rows as well."
     }
   ]
 }
