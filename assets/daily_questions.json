@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "questions": [
     {
-      "category": "python",
-      "question": "What is mutability in Python?",
-      "answer": "Mutability refers to whether an object's state can be modified after creation."
-    },
-    {
-      "category": "networking",
-      "question": "What is the OSI model?",
-      "answer": "The OSI model is a seven-layer conceptual framework used to understand and standardize network communication."
-    },
-    {
-      "category": "oop",
-      "question": "What is the Observer pattern?",
-      "answer": "The Observer pattern establishes a one-to-many dependency so that observers are notified when the subject changes state."
-    },
-    {
-      "category": "sql",
-      "question": "What is a SELF JOIN?",
-      "answer": "A SELF JOIN joins a table with itself using aliases."
-    },
-    {
-      "category": "networking",
-      "question": "What is Fast Recovery?",
-      "answer": "Fast Recovery is a TCP mechanism that reduces the congestion window after packet loss while avoiding a complete restart of Slow Start."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a distributed cache?",
-      "answer": "A distributed cache stores cached data across multiple servers to improve scalability and availability."
-    },
-    {
-      "category": "dsa",
-      "question": "What is path compression in DSU?",
-      "answer": "Path compression optimizes the Find operation by making every node on the search path point directly to the root."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a monolithic architecture?",
-      "answer": "A monolithic architecture is a software design where all application components are built and deployed as a single unit."
-    },
-    {
       "category": "os",
-      "question": "What is disk scheduling?",
-      "answer": "Disk scheduling is the process of determining the order in which disk I/O requests are serviced."
-    },
-    {
-      "category": "java",
-      "question": "What is the JVM?",
-      "answer": "The Java Virtual Machine (JVM) executes Java bytecode and provides platform independence."
-    },
-    {
-      "category": "os",
-      "question": "What is preemptive scheduling?",
-      "answer": "Preemptive scheduling allows the operating system to interrupt a running process and allocate the CPU to another process."
+      "question": "What are the four necessary conditions for deadlock?",
+      "answer": "Mutual exclusion, hold and wait, no preemption, and circular wait."
     },
     {
       "category": "dbms",
-      "question": "What is a transitive dependency?",
-      "answer": "A transitive dependency occurs when a non-key attribute depends on another non-key attribute."
+      "question": "What is an Entity-Relationship (ER) model?",
+      "answer": "The ER model is a conceptual modeling technique used to represent entities, attributes, and relationships."
     },
     {
       "category": "python",
-      "question": "How do you open a file in Python?",
-      "answer": "A file is opened using the open() function."
+      "question": "How are functions defined in Python?",
+      "answer": "Functions are defined using the def keyword followed by a function name and parameter list."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 95",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 45",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "oop",
-      "question": "What are SOLID principles?",
-      "answer": "SOLID is a set of five object-oriented design principles that improve maintainability, scalability, and flexibility."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 47",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "java",
-      "question": "What is JDK?",
-      "answer": "The Java Development Kit (JDK) is a software package that contains tools required for developing Java applications."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a schedule in DBMS?",
-      "answer": "A schedule is the sequence in which operations of multiple transactions are executed."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 92",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+      "question": "What is the Single Responsibility Principle (SRP)?",
+      "answer": "SRP states that a class should have only one reason to change, meaning it should have a single responsibility."
     },
     {
       "category": "dsa",
-      "question": "What is the difference between memoization and tabulation?",
-      "answer": "Memoization is a top-down approach using recursion and caching, while tabulation is a bottom-up approach using iterative computation."
+      "question": "What is Big Omega notation?",
+      "answer": "Big Omega notation describes the lower bound of an algorithm's growth rate."
+    },
+    {
+      "category": "networking",
+      "question": "What is the default port number for HTTPS?",
+      "answer": "The default port number for HTTPS is 443."
+    },
+    {
+      "category": "system_design",
+      "question": "What is the key challenge in designing a video streaming platform?",
+      "answer": "Efficient content storage, CDN distribution, transcoding, and large-scale video delivery."
     },
     {
       "category": "sql",
-      "question": "What is the difference between INNER JOIN and OUTER JOIN?",
-      "answer": "INNER JOIN returns only matching rows, whereas OUTER JOIN includes non-matching rows as well."
+      "question": "What is normalization in SQL databases?",
+      "answer": "Normalization is the process of organizing data to reduce redundancy and improve consistency."
+    },
+    {
+      "category": "python",
+      "question": "What is polymorphism in Python?",
+      "answer": "Polymorphism allows objects of different classes to be treated through a common interface."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 36",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "dbms",
+      "question": "What is relational algebra?",
+      "answer": "Relational algebra is a procedural query language that operates on relations and forms the theoretical foundation of SQL."
+    },
+    {
+      "category": "networking",
+      "question": "What is the Physical Layer of the OSI model?",
+      "answer": "The Physical Layer is responsible for transmitting raw bits over a communication medium."
+    },
+    {
+      "category": "os",
+      "question": "What information is stored in a PCB?",
+      "answer": "Process ID, process state, program counter, CPU registers, scheduling information, and memory management details."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 98",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a Binary Search Tree (BST)?",
+      "answer": "A BST is a binary tree in which the left subtree contains smaller values and the right subtree contains larger values than the current node."
+    },
+    {
+      "category": "sql",
+      "question": "What is a RIGHT JOIN?",
+      "answer": "RIGHT JOIN returns all rows from the right table and matching rows from the left table."
+    },
+    {
+      "category": "oop",
+      "question": "What is a parameterized constructor?",
+      "answer": "A parameterized constructor accepts arguments to initialize object state."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a message queue?",
+      "answer": "A message queue is a communication mechanism that enables asynchronous data exchange between services."
     }
   ]
 }
