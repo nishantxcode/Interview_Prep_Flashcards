@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "questions": [
     {
-      "category": "hr",
-      "question": "HR Interview Question 57",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+      "category": "python",
+      "question": "What is the purpose of the import statement?",
+      "answer": "The import statement allows code from modules and packages to be used in a program."
     },
     {
       "category": "system_design",
-      "question": "What is a CDN?",
-      "answer": "A Content Delivery Network (CDN) is a distributed network of servers that delivers content closer to users."
+      "question": "Why is consistent hashing used?",
+      "answer": "It reduces rebalancing overhead and improves scalability in distributed systems."
     },
     {
-      "category": "networking",
-      "question": "How does the TCP/IP model differ from the OSI model?",
-      "answer": "The TCP/IP model has four layers and is implementation-oriented, while the OSI model has seven layers and is conceptual."
+      "category": "oop",
+      "question": "What is compile-time polymorphism?",
+      "answer": "Compile-time polymorphism is achieved through method overloading and operator overloading."
     },
     {
-      "category": "system_design",
-      "question": "What is leader election?",
-      "answer": "Leader election is the process of selecting a single node to coordinate activities within a distributed system."
-    },
-    {
-      "category": "sql",
-      "question": "What is the HAVING clause?",
-      "answer": "HAVING filters grouped results after aggregation has been performed."
+      "category": "dbms",
+      "question": "What is a foreign key?",
+      "answer": "A foreign key is an attribute that establishes a relationship between two tables by referencing the primary key of another table."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 76",
+      "question": "Java Interview Question 95",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "sql",
+      "question": "What does SUM() do?",
+      "answer": "SUM() calculates the total of numeric values in a column."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 37",
+      "question": "HR Interview Question 47",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
+      "category": "dsa",
+      "question": "What is a data structure?",
+      "answer": "A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently."
+    },
+    {
+      "category": "python",
+      "question": "What is type casting in Python?",
+      "answer": "Type casting is the conversion of one data type into another using functions such as int(), float(), and str()."
+    },
+    {
       "category": "sql",
-      "question": "What is EXCEPT (or MINUS)?",
-      "answer": "EXCEPT returns rows present in the first query but not in the second query."
+      "question": "What is the LAG() function?",
+      "answer": "LAG() accesses data from a previous row without using a self-join."
+    },
+    {
+      "category": "oop",
+      "question": "What is setter injection?",
+      "answer": "Setter injection provides dependencies through setter methods after object creation."
     },
     {
       "category": "networking",
-      "question": "What is the purpose of the TCP three-way handshake?",
-      "answer": "It ensures both sender and receiver are ready for communication and synchronizes sequence numbers."
+      "question": "What is Slow Start in TCP?",
+      "answer": "Slow Start is a TCP congestion control algorithm that increases the congestion window exponentially until a threshold is reached."
     },
     {
-      "category": "dsa",
-      "question": "What is an adjacency matrix?",
-      "answer": "An adjacency matrix is a 2D array representation of a graph where matrix entries indicate edge existence."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a graph?",
-      "answer": "A graph is a non-linear data structure consisting of vertices and edges representing relationships between entities."
+      "category": "networking",
+      "question": "What is Fast Retransmit?",
+      "answer": "Fast Retransmit is a TCP mechanism that retransmits a lost packet after receiving multiple duplicate acknowledgments."
     },
     {
       "category": "os",
-      "question": "What are the four necessary conditions for deadlock?",
-      "answer": "Mutual exclusion, hold and wait, no preemption, and circular wait."
+      "question": "Why are system calls needed?",
+      "answer": "System calls provide a safe interface for applications to access hardware and operating system services."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a circular linked list?",
+      "answer": "A circular linked list is a linked list where the last node points back to the first node."
+    },
+    {
+      "category": "system_design",
+      "question": "What problem does the Circuit Breaker solve?",
+      "answer": "It prevents cascading failures and reduces load on unhealthy services."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 24",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
     },
     {
       "category": "os",
-      "question": "What is First Come First Serve (FCFS) scheduling?",
-      "answer": "FCFS is a non-preemptive scheduling algorithm in which processes are executed in the order they arrive."
-    },
-    {
-      "category": "oop",
-      "question": "What is the Abstract Factory pattern?",
-      "answer": "Abstract Factory provides an interface for creating families of related objects without specifying concrete classes."
+      "question": "What is a Process Control Block (PCB)?",
+      "answer": "A PCB is a data structure maintained by the operating system that stores information about a process."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 31",
+      "question": "Java Interview Question 92",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
-      "category": "python",
-      "question": "How do you open a file in Python?",
-      "answer": "A file is opened using the open() function."
-    },
-    {
-      "category": "python",
-      "question": "What is multilevel inheritance?",
-      "answer": "Multilevel inheritance occurs when a class inherits from a class that itself inherits from another class."
-    },
-    {
       "category": "dbms",
-      "question": "What is an attribute?",
-      "answer": "An attribute is a column in a table that represents a property of an entity."
-    },
-    {
-      "category": "oop",
-      "question": "Why is low coupling desirable?",
-      "answer": "Low coupling improves maintainability, flexibility, testability, and reusability."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a surrogate key?",
-      "answer": "A surrogate key is an artificial key generated by the system with no business meaning."
+      "question": "What is physical data independence?",
+      "answer": "Physical data independence is the ability to modify the internal schema without affecting the conceptual schema."
     }
   ]
 }
