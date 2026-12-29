@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "questions": [
+    {
+      "category": "hr",
+      "question": "HR Interview Question 57",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a CDN?",
+      "answer": "A Content Delivery Network (CDN) is a distributed network of servers that delivers content closer to users."
+    },
+    {
+      "category": "networking",
+      "question": "How does the TCP/IP model differ from the OSI model?",
+      "answer": "The TCP/IP model has four layers and is implementation-oriented, while the OSI model has seven layers and is conceptual."
+    },
+    {
+      "category": "system_design",
+      "question": "What is leader election?",
+      "answer": "Leader election is the process of selecting a single node to coordinate activities within a distributed system."
+    },
+    {
+      "category": "sql",
+      "question": "What is the HAVING clause?",
+      "answer": "HAVING filters grouped results after aggregation has been performed."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 76",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 37",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "sql",
+      "question": "What is EXCEPT (or MINUS)?",
+      "answer": "EXCEPT returns rows present in the first query but not in the second query."
+    },
+    {
+      "category": "networking",
+      "question": "What is the purpose of the TCP three-way handshake?",
+      "answer": "It ensures both sender and receiver are ready for communication and synchronizes sequence numbers."
+    },
+    {
+      "category": "dsa",
+      "question": "What is an adjacency matrix?",
+      "answer": "An adjacency matrix is a 2D array representation of a graph where matrix entries indicate edge existence."
+    },
+    {
+      "category": "dsa",
+      "question": "What is a graph?",
+      "answer": "A graph is a non-linear data structure consisting of vertices and edges representing relationships between entities."
+    },
     {
       "category": "os",
       "question": "What are the four necessary conditions for deadlock?",
       "answer": "Mutual exclusion, hold and wait, no preemption, and circular wait."
     },
     {
-      "category": "dbms",
-      "question": "What is an Entity-Relationship (ER) model?",
-      "answer": "The ER model is a conceptual modeling technique used to represent entities, attributes, and relationships."
-    },
-    {
-      "category": "python",
-      "question": "How are functions defined in Python?",
-      "answer": "Functions are defined using the def keyword followed by a function name and parameter list."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 95",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 45",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "oop",
-      "question": "What is the Single Responsibility Principle (SRP)?",
-      "answer": "SRP states that a class should have only one reason to change, meaning it should have a single responsibility."
-    },
-    {
-      "category": "dsa",
-      "question": "What is Big Omega notation?",
-      "answer": "Big Omega notation describes the lower bound of an algorithm's growth rate."
-    },
-    {
-      "category": "networking",
-      "question": "What is the default port number for HTTPS?",
-      "answer": "The default port number for HTTPS is 443."
-    },
-    {
-      "category": "system_design",
-      "question": "What is the key challenge in designing a video streaming platform?",
-      "answer": "Efficient content storage, CDN distribution, transcoding, and large-scale video delivery."
-    },
-    {
-      "category": "sql",
-      "question": "What is normalization in SQL databases?",
-      "answer": "Normalization is the process of organizing data to reduce redundancy and improve consistency."
-    },
-    {
-      "category": "python",
-      "question": "What is polymorphism in Python?",
-      "answer": "Polymorphism allows objects of different classes to be treated through a common interface."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 36",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "dbms",
-      "question": "What is relational algebra?",
-      "answer": "Relational algebra is a procedural query language that operates on relations and forms the theoretical foundation of SQL."
-    },
-    {
-      "category": "networking",
-      "question": "What is the Physical Layer of the OSI model?",
-      "answer": "The Physical Layer is responsible for transmitting raw bits over a communication medium."
-    },
-    {
       "category": "os",
-      "question": "What information is stored in a PCB?",
-      "answer": "Process ID, process state, program counter, CPU registers, scheduling information, and memory management details."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 98",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a Binary Search Tree (BST)?",
-      "answer": "A BST is a binary tree in which the left subtree contains smaller values and the right subtree contains larger values than the current node."
-    },
-    {
-      "category": "sql",
-      "question": "What is a RIGHT JOIN?",
-      "answer": "RIGHT JOIN returns all rows from the right table and matching rows from the left table."
+      "question": "What is First Come First Serve (FCFS) scheduling?",
+      "answer": "FCFS is a non-preemptive scheduling algorithm in which processes are executed in the order they arrive."
     },
     {
       "category": "oop",
-      "question": "What is a parameterized constructor?",
-      "answer": "A parameterized constructor accepts arguments to initialize object state."
+      "question": "What is the Abstract Factory pattern?",
+      "answer": "Abstract Factory provides an interface for creating families of related objects without specifying concrete classes."
     },
     {
-      "category": "system_design",
-      "question": "What is a message queue?",
-      "answer": "A message queue is a communication mechanism that enables asynchronous data exchange between services."
+      "category": "java",
+      "question": "Java Interview Question 31",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
+      "category": "python",
+      "question": "How do you open a file in Python?",
+      "answer": "A file is opened using the open() function."
+    },
+    {
+      "category": "python",
+      "question": "What is multilevel inheritance?",
+      "answer": "Multilevel inheritance occurs when a class inherits from a class that itself inherits from another class."
+    },
+    {
+      "category": "dbms",
+      "question": "What is an attribute?",
+      "answer": "An attribute is a column in a table that represents a property of an entity."
+    },
+    {
+      "category": "oop",
+      "question": "Why is low coupling desirable?",
+      "answer": "Low coupling improves maintainability, flexibility, testability, and reusability."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a surrogate key?",
+      "answer": "A surrogate key is an artificial key generated by the system with no business meaning."
     }
   ]
 }
