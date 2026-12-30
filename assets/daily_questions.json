@@ -1,20 +1,75 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "questions": [
     {
+      "category": "oop",
+      "question": "What is a protected access modifier?",
+      "answer": "A protected member can be accessed within the same class and its subclasses."
+    },
+    {
+      "category": "java",
+      "question": "Java Interview Question 85",
+      "answer": "Refer to the generated Java interview bank conversation for the full answer."
+    },
+    {
       "category": "python",
-      "question": "What is the purpose of the import statement?",
-      "answer": "The import statement allows code from modules and packages to be used in a program."
+      "question": "What are the different types of operators in Python?",
+      "answer": "Arithmetic, comparison, logical, assignment, bitwise, identity, and membership operators."
+    },
+    {
+      "category": "dsa",
+      "question": "What is time complexity?",
+      "answer": "Time complexity measures the amount of time an algorithm takes to run as a function of the input size."
+    },
+    {
+      "category": "networking",
+      "question": "What is a collision domain?",
+      "answer": "A collision domain is a network segment where packet collisions can occur during transmission."
+    },
+    {
+      "category": "sql",
+      "question": "What is a primary key constraint?",
+      "answer": "A primary key uniquely identifies each row in a table and cannot contain NULL values."
     },
     {
       "category": "system_design",
-      "question": "Why is consistent hashing used?",
-      "answer": "It reduces rebalancing overhead and improves scalability in distributed systems."
+      "question": "What is eventual consistency?",
+      "answer": "Eventual consistency guarantees that all replicas will converge to the same state if no new updates occur."
+    },
+    {
+      "category": "os",
+      "question": "What is multiprogramming?",
+      "answer": "Multiprogramming is a technique where multiple programs are kept in memory so the CPU can switch among them efficiently."
+    },
+    {
+      "category": "networking",
+      "question": "What is a stateful firewall?",
+      "answer": "A stateful firewall tracks the state of active connections and makes filtering decisions accordingly."
+    },
+    {
+      "category": "dsa",
+      "question": "What is inorder traversal?",
+      "answer": "Inorder traversal recursively traverses the left subtree, visits the root node, and then traverses the right subtree."
+    },
+    {
+      "category": "system_design",
+      "question": "What is a Circuit Breaker pattern?",
+      "answer": "The Circuit Breaker pattern prevents repeated calls to failing services and allows systems to recover gracefully."
     },
     {
       "category": "oop",
-      "question": "What is compile-time polymorphism?",
-      "answer": "Compile-time polymorphism is achieved through method overloading and operator overloading."
+      "question": "What is MVC architecture?",
+      "answer": "Model-View-Controller is a design pattern that separates application logic, user interface, and user input handling."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 100",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "python",
+      "question": "What are common file modes in Python?",
+      "answer": "Common file modes include 'r', 'w', 'a', 'x', 'rb', and 'wb'."
     },
     {
       "category": "dbms",
@@ -22,84 +77,29 @@
       "answer": "A foreign key is an attribute that establishes a relationship between two tables by referencing the primary key of another table."
     },
     {
-      "category": "java",
-      "question": "Java Interview Question 95",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
       "category": "sql",
-      "question": "What does SUM() do?",
-      "answer": "SUM() calculates the total of numeric values in a column."
+      "question": "What is the DELETE statement?",
+      "answer": "DELETE removes one or more rows from a table based on a specified condition."
     },
     {
       "category": "hr",
-      "question": "HR Interview Question 47",
+      "question": "HR Interview Question 34",
       "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a data structure?",
-      "answer": "A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently."
-    },
-    {
-      "category": "python",
-      "question": "What is type casting in Python?",
-      "answer": "Type casting is the conversion of one data type into another using functions such as int(), float(), and str()."
-    },
-    {
-      "category": "sql",
-      "question": "What is the LAG() function?",
-      "answer": "LAG() accesses data from a previous row without using a self-join."
-    },
-    {
-      "category": "oop",
-      "question": "What is setter injection?",
-      "answer": "Setter injection provides dependencies through setter methods after object creation."
-    },
-    {
-      "category": "networking",
-      "question": "What is Slow Start in TCP?",
-      "answer": "Slow Start is a TCP congestion control algorithm that increases the congestion window exponentially until a threshold is reached."
-    },
-    {
-      "category": "networking",
-      "question": "What is Fast Retransmit?",
-      "answer": "Fast Retransmit is a TCP mechanism that retransmits a lost packet after receiving multiple duplicate acknowledgments."
-    },
-    {
-      "category": "os",
-      "question": "Why are system calls needed?",
-      "answer": "System calls provide a safe interface for applications to access hardware and operating system services."
-    },
-    {
-      "category": "dsa",
-      "question": "What is a circular linked list?",
-      "answer": "A circular linked list is a linked list where the last node points back to the first node."
-    },
-    {
-      "category": "system_design",
-      "question": "What problem does the Circuit Breaker solve?",
-      "answer": "It prevents cascading failures and reduces load on unhealthy services."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 24",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "os",
-      "question": "What is a Process Control Block (PCB)?",
-      "answer": "A PCB is a data structure maintained by the operating system that stores information about a process."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 92",
+      "question": "Java Interview Question 62",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
       "category": "dbms",
-      "question": "What is physical data independence?",
-      "answer": "Physical data independence is the ability to modify the internal schema without affecting the conceptual schema."
+      "question": "What is Durability in ACID?",
+      "answer": "Durability guarantees that committed transactions remain permanent even after system failures."
+    },
+    {
+      "category": "os",
+      "question": "What is the difference between paging and segmentation?",
+      "answer": "Paging divides memory into fixed-size blocks, whereas segmentation divides memory into variable-sized logical units."
     }
   ]
 }
