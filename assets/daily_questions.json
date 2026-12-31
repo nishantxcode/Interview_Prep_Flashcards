@@ -1,105 +1,105 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "questions": [
     {
-      "category": "oop",
-      "question": "What is a protected access modifier?",
-      "answer": "A protected member can be accessed within the same class and its subclasses."
-    },
-    {
-      "category": "java",
-      "question": "Java Interview Question 85",
-      "answer": "Refer to the generated Java interview bank conversation for the full answer."
-    },
-    {
-      "category": "python",
-      "question": "What are the different types of operators in Python?",
-      "answer": "Arithmetic, comparison, logical, assignment, bitwise, identity, and membership operators."
-    },
-    {
-      "category": "dsa",
-      "question": "What is time complexity?",
-      "answer": "Time complexity measures the amount of time an algorithm takes to run as a function of the input size."
-    },
-    {
       "category": "networking",
-      "question": "What is a collision domain?",
-      "answer": "A collision domain is a network segment where packet collisions can occur during transmission."
-    },
-    {
-      "category": "sql",
-      "question": "What is a primary key constraint?",
-      "answer": "A primary key uniquely identifies each row in a table and cannot contain NULL values."
-    },
-    {
-      "category": "system_design",
-      "question": "What is eventual consistency?",
-      "answer": "Eventual consistency guarantees that all replicas will converge to the same state if no new updates occur."
+      "question": "What is the difference between IPv4 and IPv6?",
+      "answer": "IPv4 uses 32-bit addresses, whereas IPv6 uses 128-bit addresses and supports a vastly larger address space."
     },
     {
       "category": "os",
-      "question": "What is multiprogramming?",
-      "answer": "Multiprogramming is a technique where multiple programs are kept in memory so the CPU can switch among them efficiently."
-    },
-    {
-      "category": "networking",
-      "question": "What is a stateful firewall?",
-      "answer": "A stateful firewall tracks the state of active connections and makes filtering decisions accordingly."
-    },
-    {
-      "category": "dsa",
-      "question": "What is inorder traversal?",
-      "answer": "Inorder traversal recursively traverses the left subtree, visits the root node, and then traverses the right subtree."
-    },
-    {
-      "category": "system_design",
-      "question": "What is a Circuit Breaker pattern?",
-      "answer": "The Circuit Breaker pattern prevents repeated calls to failing services and allows systems to recover gracefully."
+      "question": "What is a kernel-level thread?",
+      "answer": "A kernel-level thread is managed directly by the operating system kernel."
     },
     {
       "category": "oop",
-      "question": "What is MVC architecture?",
-      "answer": "Model-View-Controller is a design pattern that separates application logic, user interface, and user input handling."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 100",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
-    },
-    {
-      "category": "python",
-      "question": "What are common file modes in Python?",
-      "answer": "Common file modes include 'r', 'w', 'a', 'x', 'rb', and 'wb'."
-    },
-    {
-      "category": "dbms",
-      "question": "What is a foreign key?",
-      "answer": "A foreign key is an attribute that establishes a relationship between two tables by referencing the primary key of another table."
-    },
-    {
-      "category": "sql",
-      "question": "What is the DELETE statement?",
-      "answer": "DELETE removes one or more rows from a table based on a specified condition."
-    },
-    {
-      "category": "hr",
-      "question": "HR Interview Question 34",
-      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+      "question": "What is the difference between an interface and an abstract class?",
+      "answer": "An interface defines behavior contracts, while an abstract class can provide both contracts and partial implementation."
     },
     {
       "category": "java",
-      "question": "Java Interview Question 62",
+      "question": "Java Interview Question 78",
       "answer": "Refer to the generated Java interview bank conversation for the full answer."
     },
     {
+      "category": "dsa",
+      "question": "What is Depth-First Search (DFS)?",
+      "answer": "DFS is a graph traversal algorithm that explores as far as possible along a branch before backtracking."
+    },
+    {
       "category": "dbms",
-      "question": "What is Durability in ACID?",
-      "answer": "Durability guarantees that committed transactions remain permanent even after system failures."
+      "question": "What is a non-clustered index?",
+      "answer": "A non-clustered index stores pointers to the actual data rows rather than determining their physical order."
+    },
+    {
+      "category": "sql",
+      "question": "What is a RIGHT JOIN?",
+      "answer": "RIGHT JOIN returns all rows from the right table and matching rows from the left table."
+    },
+    {
+      "category": "dsa",
+      "question": "What is the Union operation in DSU?",
+      "answer": "The Union operation merges two disjoint sets into a single set."
+    },
+    {
+      "category": "python",
+      "question": "What is a set comprehension?",
+      "answer": "A set comprehension is a concise syntax for creating sets from iterables."
+    },
+    {
+      "category": "oop",
+      "question": "Why is inheritance useful?",
+      "answer": "Inheritance promotes code reuse and establishes hierarchical relationships between classes."
+    },
+    {
+      "category": "networking",
+      "question": "What are the layers of the TCP/IP model?",
+      "answer": "Application, Transport, Internet, and Network Access layers."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 31",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "hr",
+      "question": "HR Interview Question 24",
+      "answer": "Refer to the generated HR interview bank conversation for the complete answer."
+    },
+    {
+      "category": "sql",
+      "question": "What is a clustered index?",
+      "answer": "A clustered index determines the physical order of rows in a table."
+    },
+    {
+      "category": "system_design",
+      "question": "What is fault tolerance?",
+      "answer": "Fault tolerance is the ability of a system to continue operating even when some components fail."
+    },
+    {
+      "category": "dbms",
+      "question": "What is a database constraint?",
+      "answer": "A constraint is a rule enforced on data to maintain accuracy and consistency."
+    },
+    {
+      "category": "java",
+      "question": "What is a constructor in Java?",
+      "answer": "A constructor is a special method used to initialize objects when they are created."
+    },
+    {
+      "category": "python",
+      "question": "What is a class in Python?",
+      "answer": "A class is a blueprint for creating objects that encapsulate data and behavior."
+    },
+    {
+      "category": "system_design",
+      "question": "Why is an API Gateway used?",
+      "answer": "It simplifies client communication, centralizes security, and handles cross-cutting concerns."
     },
     {
       "category": "os",
-      "question": "What is the difference between paging and segmentation?",
-      "answer": "Paging divides memory into fixed-size blocks, whereas segmentation divides memory into variable-sized logical units."
+      "question": "What is mutual exclusion?",
+      "answer": "Mutual exclusion ensures that only one process or thread can execute its critical section at a time."
     }
   ]
 }
